@@ -127,6 +127,20 @@ export const promos: Promo[] = [
   },
   {
     show: true,
+    label: 'For men · Prayer',
+    title: 'East Belfast Men’s Prayer Walk at St Clement’s',
+    when: 'Tuesday 8 December · 7:00pm – 8:15pm',
+    where: 'St Clement’s Church, Templemore Avenue',
+    cost: 'Free',
+    description:
+      'Men and leaders from churches across East Belfast meet once a month to walk and pray around a different part of the east. December’s walk is hosted by St Clement’s, and men from Glenmachan are warmly invited to go along. It’s a great chance to meet before we host the walk ourselves in January.',
+    buttonText: 'Ask about the prayer walk',
+    buttonLink: '/?reason=event#contact',
+    date: '2026-12-08',
+    hideAfter: '2026-12-08',
+  },
+  {
+    show: true,
     label: 'Sunday School · Christmas',
     title: 'Super Duper Christmas!',
     when: 'Sunday 20 December · 11:00am morning service',
