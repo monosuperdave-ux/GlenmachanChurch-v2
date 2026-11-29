@@ -64,8 +64,8 @@ export default function Home() {
           <Fireworks />
           <div className="snow" aria-hidden="true"><span /><span /><span /></div>
           <div className="hero-content container newyear-content">
-            <div className="eyebrow light christmas-eyebrow"><Star size={13} aria-hidden="true" /> Happy New Year</div>
-            <h1 id="hero-title">{newYearSeason.newYear} at <em>Glenmachan</em></h1>
+            <div className="eyebrow light christmas-eyebrow"><Star size={13} aria-hidden="true" /> Welcome to {newYearSeason.newYear}</div>
+            <h1 id="hero-title">Glenmachan Church wishes you a happy and blessed <em>New Year</em></h1>
             <blockquote className="christmas-verse">
               “See, I am doing a new thing! Now it springs up; do you not perceive it?”
               <cite>Isaiah 43:19</cite>

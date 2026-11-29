@@ -333,7 +333,7 @@ a.activity-card:hover { border-color:var(--blue); transform:translateX(4px); }
 }
 /* Keep the New Year text compact so the walking numbers are in view on a laptop screen */
 .hero-newyear { padding-top:96px; }
-.hero-newyear h1 { font-size:clamp(46px, 6vw, 80px); margin:12px 0 14px; }
+.hero-newyear h1 { font-size:clamp(34px, 4.6vw, 64px); max-width:15em; margin-left:auto; margin-right:auto; margin:12px 0 14px; }
 .newyear-content .christmas-verse { font-size:19px; }
 .newyear-content .christmas-actions { margin-top:20px; }
 .newyear-stage { width:min(100%, 960px); margin-top:0; }
