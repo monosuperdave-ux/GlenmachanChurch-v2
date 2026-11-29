@@ -311,3 +311,35 @@ a.activity-card:hover { border-color:var(--blue); transform:translateX(4px); }
   .hero-christmas .hero-links { position:relative; left:auto; right:auto; bottom:auto; padding:0 20px; margin-top:28px; }
   .hero-christmas .hero-content { padding-bottom:0; }
 }
+
+/* ── New Year homepage hero (on between the dates in src/data/christmas.ts) ── */
+.hero-newyear { flex-direction:column; align-items:stretch; justify-content:flex-start; min-height:auto; padding:120px 0 24px; background:radial-gradient(ellipse at 50% 120%, #135a78 0%, #0d2f44 45%, #081a26 100%); }
+.newyear-sky { position:absolute; inset:0; pointer-events:none; background-image:radial-gradient(1.5px 1.5px at 10% 20%, rgba(255,255,255,.8) 50%, transparent 51%), radial-gradient(1px 1px at 25% 60%, rgba(255,255,255,.6) 50%, transparent 51%), radial-gradient(2px 2px at 40% 12%, rgba(246,213,139,.9) 50%, transparent 51%), radial-gradient(1px 1px at 55% 35%, rgba(255,255,255,.7) 50%, transparent 51%), radial-gradient(1.5px 1.5px at 70% 18%, rgba(255,255,255,.8) 50%, transparent 51%), radial-gradient(1px 1px at 82% 48%, rgba(255,255,255,.6) 50%, transparent 51%), radial-gradient(2px 2px at 92% 10%, rgba(246,213,139,.8) 50%, transparent 51%), radial-gradient(1px 1px at 65% 70%, rgba(255,255,255,.5) 50%, transparent 51%); }
+.newyear-content { text-align:center; padding-top:0; }
+.newyear-content .eyebrow { justify-content:center; }
+.hero-newyear h1 { margin:18px 0 18px; }
+.hero-newyear h1 em { color:#f6d58b; }
+.newyear-content .christmas-verse { margin:0 auto; max-width:620px; }
+.newyear-content .hero-copy { margin:16px auto 0; max-width:560px; }
+.newyear-content .christmas-actions { justify-content:center; }
+.newyear-stage { position:relative; z-index:1; width:min(100%, 1100px); margin:10px auto 0; }
+.walking-years { display:block; width:100%; height:auto; overflow:hidden; }
+.newyear-stage::after { content:''; position:absolute; left:4%; right:4%; bottom:4.5%; height:2px; background:linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent); }
+.newyear-replay { position:absolute; right:12px; bottom:-6px; display:inline-flex; align-items:center; gap:6px; background:none; border:0; color:rgba(255,255,255,.6); font:600 11px 'DM Sans', sans-serif; letter-spacing:.08em; cursor:pointer; padding:8px; }
+.newyear-replay:hover { color:#fff; }
+@media (max-width: 800px) {
+  .hero-newyear { padding-top:96px; min-height:auto !important; }
+  .newyear-content .christmas-actions .button { width:100%; }
+}
+/* Keep the New Year text compact so the walking numbers are in view on a laptop screen */
+.hero-newyear { padding-top:96px; }
+.hero-newyear h1 { font-size:clamp(46px, 6vw, 80px); margin:12px 0 14px; }
+.newyear-content .christmas-verse { font-size:19px; }
+.newyear-content .christmas-actions { margin-top:20px; }
+.newyear-stage { width:min(100%, 960px); margin-top:0; }
+@media (max-width: 800px) {
+  .hero-newyear { justify-content:flex-start !important; padding-bottom:12px !important; }
+  .newyear-stage { margin-top:12px; }
+  .hero-newyear .newyear-content { padding-bottom:0; }
+  .newyear-replay { position:static; display:flex; margin:4px auto 0; }
+}

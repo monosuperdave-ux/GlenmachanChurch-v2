@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
@@ -11,6 +11,7 @@ import {
   Phone,
   ShieldCheck,
   Sparkles,
+  RotateCcw,
   Star,
   Users,
   Youtube,
@@ -19,7 +20,8 @@ import ContactForm from '@/components/ContactForm';
 import worshipTeamImg from '@/assets/Worship_Team.jpg';
 import aerialImg from '@/assets/Glenmachan_soft_edges.jpg';
 import christmasImg from '@/assets/Christmas_Snow.jpg';
-import { isChristmas } from '@/data/christmas';
+import { currentSeason, newYearSeason } from '@/data/christmas';
+import WalkingYears from '@/components/WalkingYears';
 import { groups, type CategoryId } from '@/data/churchLife';
 import { church } from '@/data/church';
 import { livePromos } from '@/data/promo';
@@ -35,7 +37,9 @@ const namesFor = (cats: CategoryId[]) => groups.filter((g) => cats.includes(g.ca
 
 export default function Home() {
   const [next, ...later] = livePromos();
-  const christmas = isChristmas();
+  const season = currentSeason();
+  const christmas = season === 'christmas';
+  const [playKey, setPlayKey] = useState(0);
 
   // Loads the Elfsight platform script (once) for the Facebook feed widget
   useEffect(() => {
@@ -50,7 +54,29 @@ export default function Home() {
 
   return (
     <>
-        {christmas ? (
+        {season === 'newyear' ? (
+        /* NEW YEAR HERO: shown between the dates in src/data/christmas.ts */
+        <section className="hero hero-newyear" aria-labelledby="hero-title">
+          <div className="newyear-sky" aria-hidden="true" />
+          <div className="hero-content container newyear-content">
+            <div className="eyebrow light christmas-eyebrow"><Star size={13} aria-hidden="true" /> Happy New Year</div>
+            <h1 id="hero-title">Hello, <em>{newYearSeason.newYear}</em></h1>
+            <blockquote className="christmas-verse">
+              “See, I am doing a new thing! Now it springs up; do you not perceive it?”
+              <cite>Isaiah 43:19</cite>
+            </blockquote>
+            <p className="hero-copy">Thank you for sharing {newYearSeason.newYear - 1} with us. As we step into a new year, we’re trusting God for all He has ahead. Why not make this the year you join us on a Sunday, at 11:00am or 6:00pm?</p>
+            <div className="christmas-actions">
+              <Link className="button button-gold" to="/plan-your-visit">Plan your visit <ArrowRight size={16} /></Link>
+              <Link className="button button-snow" to="/events">What’s on</Link>
+            </div>
+          </div>
+          <div className="newyear-stage">
+            <WalkingYears oldYear={newYearSeason.newYear - 1} newYear={newYearSeason.newYear} playKey={playKey} />
+            <button type="button" className="newyear-replay" onClick={() => setPlayKey((k) => k + 1)}><RotateCcw size={14} /> Play again</button>
+          </div>
+        </section>
+        ) : christmas ? (
         /* CHRISTMAS HERO: shown between the dates in src/data/christmas.ts */
         <section className="hero hero-christmas" aria-labelledby="hero-title">
           <div className="hero-image" style={{ backgroundImage: `linear-gradient(90deg, rgba(8,26,38,.78), rgba(10,35,48,.38) 42%, rgba(8,26,38,0) 66%), linear-gradient(0deg, rgba(8,26,38,.4), transparent 25%), url(${christmasImg})` }} />
