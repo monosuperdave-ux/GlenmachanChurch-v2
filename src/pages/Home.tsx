@@ -22,6 +22,7 @@ import aerialImg from '@/assets/Glenmachan_soft_edges.jpg';
 import christmasImg from '@/assets/Christmas_Snow.jpg';
 import { currentSeason, newYearSeason } from '@/data/christmas';
 import WalkingYears from '@/components/WalkingYears';
+import Fireworks from '@/components/Fireworks';
 import { groups, type CategoryId } from '@/data/churchLife';
 import { church } from '@/data/church';
 import { livePromos } from '@/data/promo';
@@ -57,7 +58,11 @@ export default function Home() {
         {season === 'newyear' ? (
         /* NEW YEAR HERO: shown between the dates in src/data/christmas.ts */
         <section className="hero hero-newyear" aria-labelledby="hero-title">
+          {/* The church in the snow, darkened to a winter's night so the fireworks show up */}
+          <div className="newyear-photo" style={{ backgroundImage: `url(${christmasImg})` }} aria-hidden="true" />
           <div className="newyear-sky" aria-hidden="true" />
+          <Fireworks />
+          <div className="snow" aria-hidden="true"><span /><span /><span /></div>
           <div className="hero-content container newyear-content">
             <div className="eyebrow light christmas-eyebrow"><Star size={13} aria-hidden="true" /> Happy New Year</div>
             <h1 id="hero-title">Hello, <em>{newYearSeason.newYear}</em></h1>
