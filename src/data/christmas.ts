@@ -11,12 +11,12 @@
 
 export const christmasSeason = {
   start: '2026-12-01',
-  end: '2026-12-30',
+  end: '2026-12-27',
 };
 
 export const newYearSeason = {
-  start: '2026-12-31', // New Year's Eve
-  end: '2027-01-11',
+  start: '2026-12-28', // the Monday after Christmas
+  end: '2027-01-10', // the second Sunday of January
   newYear: 2027, // the year that walks on and waves
 };
 
