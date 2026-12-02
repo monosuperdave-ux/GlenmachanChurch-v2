@@ -3,7 +3,8 @@
 
 const SITE = 'Glenmachan Church';
 
-export const pageMeta: Record<string, { title: string; description: string }> = {
+// image (optional): the picture shown when the page is shared on Facebook etc, 1200 x 630.
+export const pageMeta: Record<string, { title: string; description: string; image?: string }> = {
   '/': {
     title: 'Glenmachan Church of God | A City on a Hill, East Belfast',
     description: 'A welcoming church family in East Belfast. Sunday services at 11:00am and 6:00pm on Glenmachan Road, with groups for every age through the week.',
@@ -59,6 +60,7 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
   '/christmas': {
     title: `Christmas at Glenmachan | ${SITE}`,
     description: 'Christmas services at Glenmachan Church of God, East Belfast: Christmas Celebration, Carols by Candlelight, Christmas Day and New Year’s Eve. Everyone welcome.',
+    image: '/images/share/christmas-at-glenmachan.jpg',
   },
   '/events': {
     title: `What’s On | ${SITE}`,
