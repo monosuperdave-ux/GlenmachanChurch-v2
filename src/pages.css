@@ -354,3 +354,30 @@ a.activity-card:hover { border-color:var(--blue); transform:translateX(4px); }
 @media (max-width: 800px) { .fireworks { inset: 30px 0 auto 0; height: 360px; } }
 .hero-newyear .newyear-stage::after { display:none; }
 @media (prefers-reduced-motion: reduce) { .fireworks { display:none; } }
+
+/* ── Christmas at Glenmachan page (/christmas) ── */
+.christmas-page-hero { position:relative; overflow:hidden; }
+.christmas-page-photo { position:absolute; inset:0; background-size:cover; background-position:50% 60%; }
+.christmas-page-photo::after { content:''; position:absolute; inset:0; background:linear-gradient(90deg, rgba(8,26,38,.88), rgba(8,26,38,.6) 55%, rgba(8,26,38,.35)); }
+.christmas-page-hero .page-hero-content { position:relative; z-index:2; }
+.christmas-page-hero .christmas-verse { margin:22px 0 4px; }
+.christmas-page-hero h1 em { color:#f6d58b; }
+.xmas-programme { list-style:none; padding:0; margin:46px 0 0; display:grid; gap:20px; }
+.xmas-item { display:grid; grid-template-columns:96px 1fr 220px; gap:32px; align-items:center; background:#fff; border:1px solid var(--line); border-left:4px solid #f6d58b; border-radius:12px; padding:26px 28px; box-shadow:0 12px 25px rgba(20,37,52,.06); }
+.xmas-date { display:flex; flex-direction:column; align-items:center; justify-content:center; background:var(--navy); color:#fff; border-radius:10px; padding:14px 6px; text-transform:uppercase; letter-spacing:.14em; font-size:11px; font-weight:700; }
+.xmas-date strong { font-family:'Playfair Display', serif; font-size:40px; line-height:1.05; letter-spacing:0; color:#f6d58b; }
+.xmas-body .section-label { color:var(--orange); }
+.xmas-body h3 { font-family:'Playfair Display', serif; font-size:clamp(24px, 2.6vw, 32px); line-height:1.15; color:var(--navy); margin-top:8px; }
+.xmas-body p { color:var(--slate); font-size:15px; line-height:1.7; margin-top:14px; }
+.xmas-poster { width:100%; height:auto; border-radius:10px; box-shadow:0 12px 25px rgba(20,37,52,.14); }
+.xmas-item:not(:has(.xmas-poster)) { grid-template-columns:96px 1fr; }
+.service-lift { display:inline-flex; align-items:center; gap:6px; margin-top:8px; font-size:11px; font-weight:700; color:var(--orange); }
+.service-lift:hover { text-decoration:underline; }
+.lift-card { border-left:4px solid var(--orange); }
+.lift-card .contact-line { margin-top:16px; }
+@media (max-width: 800px) {
+  .xmas-item, .xmas-item:not(:has(.xmas-poster)) { grid-template-columns:1fr; gap:14px; padding:20px 18px; }
+  .xmas-date { flex-direction:row; justify-content:flex-start; gap:10px; width:max-content; padding:8px 14px; }
+  .xmas-date strong { font-size:22px; }
+  .xmas-poster { max-width:320px; }
+}

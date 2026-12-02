@@ -56,6 +56,10 @@ export const pageMeta: Record<string, { title: string; description: string }> = 
     title: `SALT Ministry | ${SITE}`,
     description: 'Serving All, Labouring Together: our food hamper and support ministry for local families in need.',
   },
+  '/christmas': {
+    title: `Christmas at Glenmachan | ${SITE}`,
+    description: 'Christmas services at Glenmachan Church of God, East Belfast: Christmas Celebration, Carols by Candlelight, Christmas Day and New Year’s Eve. Everyone welcome.',
+  },
   '/events': {
     title: `What’s On | ${SITE}`,
     description: 'Upcoming events at Glenmachan Church of God in East Belfast: special nights, dinners and days out. Everyone welcome.',

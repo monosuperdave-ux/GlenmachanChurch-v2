@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
+  Bus,
   CalendarDays,
   Check,
   Facebook,
@@ -99,7 +100,7 @@ export default function Home() {
               </blockquote>
               <p className="hero-copy mobile-copy">Christmas is the celebration of Jesus coming into the world. Whether you’ve been part of our church family for years or haven’t been to church in a long time, you’re warmly welcome to join us this Christmas.</p>
               <div className="christmas-actions">
-                <Link className="button button-gold" to="/events">See what’s on this Christmas <ArrowRight size={16} /></Link>
+                <Link className="button button-gold" to="/christmas">See our Christmas services <ArrowRight size={16} /></Link>
                 <Link className="button button-snow" to="/plan-your-visit">Plan your visit</Link>
               </div>
             </div>
@@ -194,7 +195,7 @@ export default function Home() {
           <div className="container services-grid">
             <div className="services-intro"><div className="section-label">Make room for the good</div><h2>Join us<br /><span>this week.</span></h2><p>Come as you are. There’s a seat and a friendly face waiting for you.</p><Link className="button button-dark" to="/plan-your-visit">Plan your visit <ArrowRight size={17} /></Link></div>
             <div className="service-list">
-              <article className="service-card featured"><div className="service-time"><span>Sundays</span><strong>11:00<small>am</small></strong></div><div><h3>Sunday Morning Service</h3><p>Family Worship · Communion · Sunday School · Youth Church</p><span className="service-note">Coffee & fellowship after the service.</span></div><ArrowRight className="service-arrow" size={20} /></article>
+              <article className="service-card featured"><div className="service-time"><span>Sundays</span><strong>11:00<small>am</small></strong></div><div><h3>Sunday Morning Service</h3><p>Family Worship · Communion · Sunday School · Youth Church</p><span className="service-note">Coffee & fellowship after the service.</span><Link className="service-lift" to="/plan-your-visit#lift"><Bus size={14} aria-hidden="true" /> Need a lift? Our minibus can pick you up</Link></div><ArrowRight className="service-arrow" size={20} /></article>
               <article className="service-card"><div className="service-time"><span>Sundays</span><strong>6:00<small>pm</small></strong></div><div><h3>Sunday Evening Family Service</h3><p>A relaxed and welcoming gathering with Bible teaching, fellowship and refreshments.</p><span className="service-note">Everyone is welcome.</span></div><ArrowRight className="service-arrow" size={20} /></article>
               <article className="service-card"><div className="service-time"><span>Wednesday</span><strong>7:30<small>pm</small></strong></div><div><h3>Midweek Prayer Meeting</h3><p>A short time of worship and open prayer, in the coffee bar. Everyone is welcome.</p></div><ArrowRight className="service-arrow" size={20} /></article>
             </div>

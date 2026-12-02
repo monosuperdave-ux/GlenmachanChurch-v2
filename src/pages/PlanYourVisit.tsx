@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Baby, Car, Clock3, DoorOpen, HeartHandshake, Mail, MapPin, Phone, Shirt } from 'lucide-react';
-import { church } from '@/data/church';
+import { ArrowRight, Baby, Bus, Car, Clock3, DoorOpen, HeartHandshake, Mail, MapPin, Phone, Shirt } from 'lucide-react';
+import { church, minibus } from '@/data/church';
 
 export default function PlanYourVisit() {
   return (
@@ -31,7 +31,7 @@ export default function PlanYourVisit() {
               <div>
                 <h3>Sunday Morning Service</h3>
                 <p>Praise and worship, communion, prayer and Bible teaching. Sunday School and Youth Church run during the service.</p>
-                <span className="service-note">Coffee &amp; fellowship after the service.</span>
+                <span className="service-note">Coffee &amp; fellowship after the service. Need a lift? <a href="#lift">Our minibus can pick you up.</a></span>
               </div>
             </article>
             <article className="service-card">
@@ -66,6 +66,17 @@ export default function PlanYourVisit() {
               <h3>Where can I park?</h3>
               <p>Parking is free. Please follow the one-way system around the site. At busy times a team helps to manage the car park.</p>
               <p>As well as disabled and accessibility bays, we have a few priority bays for anyone with limited mobility.</p>
+            </article>
+
+            <article className="info-card wide lift-card" id="lift">
+              <div className="info-icon"><Bus size={22} /></div>
+              <h3>{minibus.title}</h3>
+              <p>{minibus.text}</p>
+              <p>{minibus.howToBook} We’ll let you know your pick-up time.</p>
+              <div className="contact-line">
+                <a href={church.phoneLink}><Phone size={18} /> {church.phone}</a>
+                <a href={`mailto:${church.email}?subject=${encodeURIComponent('A lift to church on Sunday')}`}><Mail size={18} /> Or email the office</a>
+              </div>
             </article>
 
             <article className="info-card">

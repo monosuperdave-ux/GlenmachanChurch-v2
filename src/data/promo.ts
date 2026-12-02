@@ -10,6 +10,7 @@
 // hideAfter:         the event disappears by itself after this date (YYYY-MM-DD).
 // image:             put the poster in public/images/events and give its path here.
 //                    Leave it as '' for no poster.
+// christmas:         true also lists the event on the Christmas page (/christmas).
 // ─────────────────────────────────────────────────────────────
 
 import { revivalYouthDates } from './churchLife';
@@ -33,6 +34,7 @@ export type Promo = {
   buttonLink?: string;
   date: string;
   hideAfter: string;
+  christmas?: boolean; // also show it on the Christmas at Glenmachan page
 };
 
 export const promos: Promo[] = [
@@ -141,19 +143,84 @@ export const promos: Promo[] = [
   },
   {
     show: true,
-    label: 'Sunday School · Christmas',
-    title: 'Super Duper Christmas!',
-    when: 'Sunday 20 December · 11:00am morning service',
-    where: 'Glenmachan Church of God',
-    cost: 'Free, everyone welcome',
+    christmas: true,
+    label: 'Christmas · Sunday morning',
+    title: 'Christmas Celebration',
+    when: 'Sunday 20 December · 11:00am',
+    where: 'The Main Sanctuary, Glenmachan Church of God',
+    cost: 'Everyone welcome',
     description:
-      'Our Sunday School children are telling the Christmas story, and you’re invited! From Isaiah’s promise that “to us a child is born” to Mary and Joseph, the shepherds, the angels and the wise men following the star, the children will lead us through the Bible readings, with songs along the way including Super Duper Christmas, the Shepherd Song and Christmas (Happens in My Heart). Bring the grandparents, the aunts and uncles and the neighbours: it’s a lovely way to start Christmas week.',
-    image: '/images/events/super-duper-christmas-2026.jpg',
-    imageAlt: 'Super Duper Christmas poster: our Sunday School presents the Christmas story, told by the children with songs and Bible readings. “For to us a child is born, to us a son is given”, Isaiah 9:6. Sunday 20 December, 11am morning service. Everyone welcome.',
+      'Our biggest Sunday morning of the year, and the whole church family is taking part. The Sunday School present Super Duper Christmas, telling the Christmas story through Bible readings and songs, from Isaiah’s promise that “to us a child is born” to the shepherds, the angels and the wise men following the star. Youth Church, the Reign youth choir, the Sanctuary Choir and our soloists all join in too. Bring the grandparents, the neighbours and anyone who’d love to hear the Christmas story this year.',
+    image: '/images/events/christmas-celebration-2026.jpg',
+    imageAlt: 'Christmas Celebration poster: Sunday 20 December, 11am, Main Sanctuary. Featuring Super Duper Christmas by the Sunday School, with Youth Church, the Reign youth choir, the Sanctuary Choir and soloists. “For to us a child is born, to us a son is given”, Isaiah 9:6. Everyone welcome.',
     buttonText: 'Plan your visit',
     buttonLink: '/plan-your-visit',
     date: '2026-12-20',
     hideAfter: '2026-12-20',
+  },
+  {
+    show: true,
+    christmas: true,
+    label: 'Christmas · Sunday evening',
+    title: 'Carols by Candlelight',
+    when: 'Sunday 20 December · 6:00pm',
+    where: 'The Minor Youth Halls, Glenmachan Church of God',
+    cost: 'Everyone welcome',
+    description:
+      'A traditional carol service by candlelight: the much-loved carols we all know, and the Christmas story read from the Bible, in place of our usual Sunday evening service. Afterwards, stay on for a Christmas chip, with tea, coffee and festive treats. A lovely, gentle way into Christmas week, and the perfect first visit if you haven’t been to church in a while.',
+    image: '/images/events/carols-by-candlelight-2026.jpg',
+    imageAlt: 'Carols by Candlelight poster: Sunday 20 December, 6pm, Minor Youth Halls. A traditional carol service with Bible readings and carols, followed by a Christmas chip, tea, coffee and treats. Everyone welcome.',
+    buttonText: 'Plan your visit',
+    buttonLink: '/plan-your-visit',
+    date: '2026-12-20',
+    hideAfter: '2026-12-20',
+  },
+  {
+    show: true,
+    christmas: true,
+    label: 'Christmas Day',
+    title: 'Christmas Day Celebration',
+    when: 'Friday 25 December · 11:00am',
+    where: 'Glenmachan Church of God (we’ll confirm which hall nearer the day)',
+    cost: 'Everyone welcome',
+    description:
+      'Before the presents and the turkey, start Christmas Day by celebrating the birth of Jesus together. A joyful service for the whole family, and you’ll be home in good time for Christmas dinner.',
+    buttonText: 'Plan your visit',
+    buttonLink: '/plan-your-visit',
+    date: '2026-12-25',
+    hideAfter: '2026-12-25',
+  },
+  {
+    show: true,
+    christmas: true,
+    label: 'Sunday · One service only',
+    title: 'Sunday Morning with guest speaker David Kitchen',
+    when: 'Sunday 27 December · 11:00am',
+    where: 'The Main Sanctuary, Glenmachan Church of God',
+    cost: 'Everyone welcome',
+    description:
+      'On the Sunday after Christmas we meet together for one service only, at 11:00am in the Main Sanctuary, and we’re delighted to welcome David Kitchen as our guest speaker. Please note there is no evening service that day.',
+    buttonText: 'Plan your visit',
+    buttonLink: '/plan-your-visit',
+    date: '2026-12-27',
+    hideAfter: '2026-12-27',
+  },
+  {
+    show: true,
+    christmas: true,
+    label: 'Old Year’s Night',
+    title: 'New Year’s Eve: see in 2027 together',
+    when: 'Thursday 31 December · from 10:00pm',
+    where: 'The Minor Youth Halls and coffee bar, Glenmachan Church of God',
+    cost: 'Everyone welcome',
+    description:
+      'Why see in the New Year on your own? Join us from 10pm for food and a quiz, then as midnight comes we’ll turn to praise and worship, thanking God for all of 2026 and trusting Him with all of 2027. A great night of fun, fellowship and faith to begin the year.',
+    image: '/images/events/new-years-eve-2026.jpg',
+    imageAlt: 'New Year’s Eve poster: Thursday 31 December from 10pm in the Minor Youth Halls and coffee bar. Food, a quiz, then praise and worship to see in 2027. Everyone welcome.',
+    buttonText: 'Plan your visit',
+    buttonLink: '/plan-your-visit',
+    date: '2026-12-31',
+    hideAfter: '2026-12-31',
   },
   {
     show: true,
