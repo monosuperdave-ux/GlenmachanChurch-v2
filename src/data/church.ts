@@ -16,6 +16,7 @@ export const church = {
 // The Sunday morning minibus. Shown on Plan Your Visit, the homepage and the Christmas page.
 export const minibus = {
   title: 'Need a lift to church?',
-  text: 'Our church minibus runs on Sunday mornings. We’ll pick you up, bring you to the 11:00am service and take you home again afterwards. It covers East Belfast, out as far as Holywood.',
+  text: 'Our free church minibus runs on Sunday mornings. We’ll pick you up, bring you to the 11:00am service and take you home again afterwards. It covers East Belfast, out as far as Holywood.',
   howToBook: 'To book a seat, ring the church office by the Wednesday before the Sunday you’d like to come.',
+  note: 'Please note: the minibus isn’t wheelchair accessible.',
 };

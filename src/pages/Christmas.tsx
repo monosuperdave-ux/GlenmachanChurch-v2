@@ -80,7 +80,7 @@ export default function Christmas() {
               <div className="info-icon"><Bus size={22} /></div>
               <h3>{minibus.title}</h3>
               <p>{minibus.text} That includes our Christmas Celebration on Sunday 20 December.</p>
-              <p>{minibus.howToBook}</p>
+              <p>{minibus.howToBook} {minibus.note}</p>
               <a className="text-link" href={church.phoneLink}><Phone size={17} /> {church.phone}</a>
             </article>
             <article className="info-card">

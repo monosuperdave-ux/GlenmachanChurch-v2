@@ -73,6 +73,7 @@ export default function PlanYourVisit() {
               <h3>{minibus.title}</h3>
               <p>{minibus.text}</p>
               <p>{minibus.howToBook} We’ll let you know your pick-up time.</p>
+              <p>{minibus.note}</p>
               <div className="contact-line">
                 <a href={church.phoneLink}><Phone size={18} /> {church.phone}</a>
                 <a href={`mailto:${church.email}?subject=${encodeURIComponent('A lift to church on Sunday')}`}><Mail size={18} /> Or email the office</a>
