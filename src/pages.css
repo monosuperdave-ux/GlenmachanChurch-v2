@@ -261,6 +261,10 @@ a.activity-card:hover { border-color:var(--blue); transform:translateX(4px); }
   .site-header { padding-left:3%; padding-right:3%; }
   .main-nav { gap:12px; font-size:11px; letter-spacing:.01em; }
   .nav-button { padding:9px 11px; }
+  .main-nav { margin-left:16px; }
+}
+@media (min-width: 801px) and (max-width: 900px) {
+  .main-nav { gap:9px; }
 }
 
 /* Boys' Brigade and Girls' Brigade pages */

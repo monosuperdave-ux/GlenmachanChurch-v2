@@ -13,6 +13,7 @@ const navItems = [
   { label: 'Church Life', to: '/church-life' },
   { label: 'Support', to: '/support-ministries' },
   { label: 'What’s On', to: '/events' },
+  { label: 'Photos', to: '/photos' },
   { label: 'Sermons', to: '/sermons' },
   { label: 'Contact', to: '/#contact' },
   { label: 'Find Us', to: '/#visit' },
