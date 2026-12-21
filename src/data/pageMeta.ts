@@ -66,6 +66,11 @@ export const pageMeta: Record<string, { title: string; description: string; imag
     title: `What’s On | ${SITE}`,
     description: 'Upcoming events at Glenmachan Church of God in East Belfast: special nights, dinners and days out. Everyone welcome.',
   },
+  '/photos': {
+    title: `Photos | ${SITE}`,
+    description: 'Photos from recent events at Glenmachan Church of God in East Belfast, from Carols by Candlelight to the Christmas chip afterwards.',
+    image: '/images/share/photos.jpg',
+  },
   '/sermons': {
     title: `Sermons | ${SITE}`,
     description: 'Watch recent Sunday services and messages from Glenmachan Church of God.',

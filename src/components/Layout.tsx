@@ -88,6 +88,7 @@ export default function Layout() {
               <li><Link to="/church-life">Church life</Link></li>
               <li><Link to="/support-ministries">Support ministries</Link></li>
               <li><Link to="/events">What’s on</Link></li>
+              <li><Link to="/photos">Photos</Link></li>
               <li><Link to="/sermons">Sermons</Link></li>
               <li><Link to="/privacy">Privacy &amp; cookies</Link></li>
             </ul>

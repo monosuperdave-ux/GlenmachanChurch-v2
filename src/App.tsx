@@ -15,6 +15,7 @@ import Hope from './pages/Hope';
 import SundaySchool from './pages/SundaySchool';
 import Events from './pages/Events';
 import Christmas from './pages/Christmas';
+import Photos from './pages/Photos';
 import BoysBrigade from './pages/BoysBrigade';
 import GirlsBrigade from './pages/GirlsBrigade';
 
@@ -31,6 +32,7 @@ export default function App() {
           <Route path="events" element={<Events />} />
           <Route path="christmas" element={<Christmas />} />
           <Route path="church-life" element={<ChurchLife />} />
+          <Route path="photos" element={<Photos />} />
           <Route path="support-ministries" element={<SupportMinistries />} />
           <Route path="family-care-in-cancer" element={<FamilyCareInCancer />} />
           <Route path="sermons" element={<Sermons />} />
