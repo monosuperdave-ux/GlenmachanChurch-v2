@@ -47,4 +47,25 @@ export const albums: Album[] = [
       { file: '10', alt: 'Four of the kitchen team laughing and hugging together' },
     ],
   },
+  {
+    id: '2026-seniors-christmas-dinner',
+    title: 'Senior Members Christmas Dinner',
+    date: '2026-11-26',
+    when: 'Thursday 26 November 2026',
+    blurb:
+      'A wonderful afternoon out at Hillmount Garden Centre for our senior members: Christmas dinner and crackers, live music, and plenty of good company.',
+    facebookAlbum: 'https://www.facebook.com/glenmachan.church/posts/pfbid0245FLGjHtsx22Acjr6AiNg2FUEEQtxUyNqwpsYHggXdYbHEBZwv2teyGi18CiKHhCl',
+    photos: [
+      { file: '01', alt: 'The restaurant at Hillmount full of guests at tables set for Christmas dinner' },
+      { file: '02', alt: 'A singer with a microphone beside the keyboard, entertaining the guests' },
+      { file: '03', alt: 'Guests smiling round a table with crackers, beside a decorated Christmas tree' },
+      { file: '04', alt: 'Two ladies in their Christmas best smiling at their table' },
+      { file: '05', alt: 'A trumpeter and guitarist playing, with a singer at the music stand' },
+      { file: '06', alt: 'A smiling couple in festive colours beside a Christmas tree' },
+      { file: '07', alt: 'A wide view of the room, with guests enjoying their dinner and chatting' },
+      { file: '08', alt: 'A smiling couple sitting together at their table' },
+      { file: '09', alt: 'Three friends at a table, one standing with a hand on another’s shoulder' },
+      { file: '10', alt: 'Three gentlemen smiling at their table with Christmas crackers' },
+    ],
+  },
 ];
