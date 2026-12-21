@@ -33,6 +33,7 @@ export const albums: Album[] = [
     when: 'Sunday 20 December 2026',
     blurb:
       'The Minor Youth Halls full to the doors for carols, candlelight and the Christmas story read from the Bible, followed by a Christmas chip and a good catch-up.',
+    facebookAlbum: 'https://www.facebook.com/glenmachan.church/posts/pfbid02YxK5jFR8DCwisH1GyNb5VJ8EBAoZEtuS3XK1Mz9CRUddBrszSZVndBF1h3kGBafLl',
     photos: [
       { file: '01', alt: 'Two worship leaders at the front beside the screen reading Carols by Candlelight, with the congregation in the foreground' },
       { file: '02', alt: 'The candlelit hall, with fairy lights, a Christmas tree and a full congregation facing the front' },
