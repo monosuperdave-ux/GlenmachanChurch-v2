@@ -68,4 +68,25 @@ export const albums: Album[] = [
       { file: '10', alt: 'Three gentlemen smiling at their table with Christmas crackers' },
     ],
   },
+  {
+    id: '2026-11-adelphos',
+    title: 'Adelphos Men’s Night',
+    date: '2026-11-20',
+    when: 'Friday 20 November 2026',
+    blurb:
+      '26 men, one evening, and zero chance of a quiet word. Bowls, pool, table tennis and hot dogs at “the youth club for the older man”, with a special guest sharing his testimony.',
+    facebookAlbum: 'https://www.facebook.com/glenmachan.church/posts/pfbid02DK2skFfKJGyf6gTe5AqSoo3MScRge4YkojceDGutfsB7UyRpV9kYcL5Gs7Z8E1snl',
+    photos: [
+      { file: '01', alt: 'A man sending a bowl down the green from his wheelchair, with friends looking on, mugs in hand' },
+      { file: '02', alt: 'Three men grinning for a selfie, one giving a thumbs up' },
+      { file: '03', alt: 'A man lining up a shot at the pool table while two others watch' },
+      { file: '04', alt: 'Two men in the middle of a table tennis rally' },
+      { file: '05', alt: 'A man bowling on the indoor green as four others wait their turn' },
+      { file: '06', alt: 'Looking down the indoor bowls mat towards the men at the far end', tall: true },
+      { file: '07', alt: 'Games of pool under way on two tables in the hall' },
+      { file: '08', alt: 'A smiling volunteer behind a table of hot dogs, buns and tea' },
+      { file: '09', alt: 'Men helping themselves to hot dogs and tea at the supper table' },
+      { file: '10', alt: 'The men sitting round tables in the coffee bar, listening to a speaker at the front' },
+    ],
+  },
 ];
