@@ -181,7 +181,7 @@ export const promos: Promo[] = [
     label: 'Christmas Day',
     title: 'Christmas Day Celebration',
     when: 'Friday 25 December · 11:00am',
-    where: 'Glenmachan Church of God (we’ll confirm which hall nearer the day)',
+    where: 'The Main Sanctuary, Glenmachan Church of God',
     cost: 'Everyone welcome',
     description:
       'Before the presents and the turkey, start Christmas Day by celebrating the birth of Jesus together. A joyful service for the whole family, and you’ll be home in good time for Christmas dinner.',
