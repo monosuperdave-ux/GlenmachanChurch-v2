@@ -89,4 +89,24 @@ export const albums: Album[] = [
       { file: '10', alt: 'The men sitting round tables in the coffee bar, listening to a speaker at the front' },
     ],
   },
+  {
+    id: '2026-10-pizza-and-praise',
+    title: 'Pizza and Praise',
+    date: '2026-10-25',
+    when: 'Sunday 25 October 2026',
+    blurb:
+      'Packed-out halls and an absolute cracker of an evening: every age together for worship, pizza and pumpkin decorating, with sparklers outside the coffee bar to finish.',
+    facebookAlbum: 'https://www.facebook.com/glenmachan.church/posts/pfbid02NiRpucSuR8WEGjk2qsR935KW6nJ2Sv1QrefEr5RMcD5oYCwBD37xTtG6ko3hrmN3l',
+    photos: [
+      { file: '01', alt: 'A packed hall standing to sing, seen from the back, with the worship band at the front' },
+      { file: '02', alt: 'A singer at the microphone, with a pianist and drummer beside her' },
+      { file: '03', alt: 'A guitarist and two singers leading worship in blue light' },
+      { file: '04', alt: 'A drummer playing, in black and white' },
+      { file: '05', alt: 'The song words on a laptop, with the worship band singing beyond', tall: true },
+      { file: '06', alt: 'The full worship band leading the singing, in black and white' },
+      { file: '07', alt: 'A man with a microphone speaking to the congregation' },
+      { file: '08', alt: 'Helpers serving chips beside plates of biscuits and buns' },
+      { file: '09', alt: 'Three smiling friends, arms round one another, in the kitchen' },
+    ],
+  },
 ];
