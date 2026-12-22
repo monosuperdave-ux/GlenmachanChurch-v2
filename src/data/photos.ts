@@ -48,6 +48,26 @@ export const albums: Album[] = [
     ],
   },
   {
+    id: '2026-12-memory-lane-christmas',
+    title: 'Memory Lane Christmas Dinner',
+    date: '2026-12-09',
+    when: 'Wednesday 9 December 2026',
+    blurb:
+      'A delicious Christmas dinner with all the trimmings for our Wednesday Memory Lane friends, with a quiz, a song, carols, and plenty of fun and laughter.',
+    photos: [
+      { file: '01', alt: 'Friends in Christmas jumpers round a table, one dressed in a red and green reindeer outfit' },
+      { file: '02', alt: 'Six of the Memory Lane team smiling together by the kitchen, some in Christmas jumpers' },
+      { file: '03', alt: 'Long tables of guests in the coffee bar, set with red and white napkins', tall: true },
+      { file: '04', alt: 'A plate of Christmas dinner with stuffing, carrots, sprouts, potatoes and gravy' },
+      { file: '05', alt: 'A smiling couple at their table under the Christmas bunting' },
+      { file: '06', alt: 'Four ladies in their Christmas best smiling at their table' },
+      { file: '07', alt: 'A helper in a festive jumper and red bow showing off two big trays of stuffing', tall: true },
+      { file: '08', alt: 'A smiling gentleman at a long table set for Christmas dinner' },
+      { file: '09', alt: 'A man singing into a microphone in front of the drum kit', tall: true },
+      { file: '10', alt: 'A long table laid with red napkins and flowers, ready for the guests', tall: true },
+    ],
+  },
+  {
     id: '2026-seniors-christmas-dinner',
     title: 'Senior Members Christmas Dinner',
     date: '2026-11-26',
