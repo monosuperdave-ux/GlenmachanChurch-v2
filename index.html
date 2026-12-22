@@ -9,6 +9,27 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600;1,700&display=swap" />
     <link rel="icon" type="image/png" href="/Logo.png" />
+    <!-- If the site's own code or styles don't load (say, someone visits in the few seconds while an
+         update goes out), wait a moment and try again, up to three times, rather than stay blank -->
+    <script>
+      (function () {
+        var failed = false;
+        addEventListener('error', function (e) {
+          var file = e.target && (e.target.src || e.target.href);
+          if (failed || !file || !/^(SCRIPT|LINK)$/.test(e.target.tagName) || file.indexOf(location.origin + '/assets/') !== 0) return;
+          failed = true;
+          try {
+            var tries = Number(sessionStorage.getItem('reload-tries') || 0);
+            if (tries >= 3) return;
+            sessionStorage.setItem('reload-tries', tries + 1);
+            setTimeout(function () { location.reload(); }, 3000);
+          } catch (err) { /* storage is switched off: leave the page as it is */ }
+        }, true);
+        addEventListener('load', function () {
+          try { if (!failed) sessionStorage.removeItem('reload-tries'); } catch (err) { /* as above */ }
+        });
+      })();
+    </script>
     <title>Glenmachan Church of God | A City on a Hill, East Belfast</title>
     <!-- Link previews (Facebook, WhatsApp etc). Each page's own title, description and picture are
          swapped in by functions/_middleware.ts, using src/data/pageMeta.ts -->
