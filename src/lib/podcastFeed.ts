@@ -78,7 +78,28 @@ export function parseFeed(xml: string): Episode[] {
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
+// What happened on the last read, for checking problems: see the X-Podcast-Feed header on /api/podcast
+export let feedNote = '';
+
+// Cloudflare keeps a good copy for 15 minutes, but never keeps an error. If the feed can't be
+// read, it is tried once more at a fresh address before giving up.
 export async function loadEpisodes(): Promise<Episode[] | null> {
-  const res = await fetch(PODCAST_FEED, { cf: { cacheTtl: 900, cacheEverything: true } } as RequestInit);
-  return res.ok ? parseFeed(await res.text()) : null;
+  const fresh = `${PODCAST_FEED}?t=${Math.floor(Date.now() / 900_000)}`;
+  const notes: string[] = [];
+  for (const url of [PODCAST_FEED, fresh]) {
+    try {
+      const res = await fetch(url, {
+        headers: { Accept: 'application/rss+xml, application/xml, text/xml' },
+        cf: { cacheEverything: true, cacheTtlByStatus: { '200-299': 900, '300-599': -1 } },
+      } as RequestInit);
+      const episodes = res.ok ? parseFeed(await res.text()) : [];
+      notes.push(`${res.status}/${episodes.length}`);
+      if (episodes.length) return episodes;
+    } catch (e) {
+      notes.push(e instanceof Error ? e.message.replace(/[^\x20-\x7e]/g, '').slice(0, 120) : 'failed');
+    } finally {
+      feedNote = notes.join(', ');
+    }
+  }
+  return null;
 }

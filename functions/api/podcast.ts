@@ -6,13 +6,14 @@
 // usually within half an hour. No API key or account needed.
 // ─────────────────────────────────────────────────────────────
 
-import { loadEpisodes } from '../../src/lib/podcastFeed';
+import { feedNote, loadEpisodes } from '../../src/lib/podcastFeed';
 
 const json = (body: unknown, status = 200) =>
   new Response(JSON.stringify(body), {
     status,
     headers: {
       'Content-Type': 'application/json',
+      'X-Podcast-Feed': feedNote || 'none',
       'Cache-Control': status === 200 ? 'public, max-age=300, s-maxage=900' : 'no-store',
     },
   });
