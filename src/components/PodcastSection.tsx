@@ -1,12 +1,12 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { BookOpen, Download, Headphones, Pause, Play, Search } from 'lucide-react';
+import { BookOpen, Download, Headphones, Pause, Play, Podcast, Search } from 'lucide-react';
 import { church } from '@/data/church';
 import type { Episode } from '@/lib/podcastFeed';
 
 // The church podcast: sermons to listen to or download. The list comes from /api/podcast,
 // which reads the podcast's feed, so new sermons added in Spotify for Creators appear by
 // themselves. If it can't be reached (or when testing with `npm run dev`), visitors still
-// get the Spotify button.
+// get the Spotify and Apple Podcasts buttons.
 
 const PAGE_SIZE = 8;
 
@@ -140,10 +140,11 @@ export default function PodcastSection() {
           </div>
         )}
 
-        {status === 'unavailable' && <p className="podcast-none">The list of sermons can’t be loaded just now, but you can still listen on Spotify.</p>}
+        {status === 'unavailable' && <p className="podcast-none">The list of sermons can’t be loaded just now, but you can still listen on Spotify or Apple Podcasts.</p>}
 
         <div className="page-hero-actions centered podcast-apps">
           <a className="button button-dark" href={church.podcastSpotify} target="_blank" rel="noreferrer"><Headphones size={16} /> Listen on Spotify</a>
+          <a className="button button-dark" href={church.podcastApple} target="_blank" rel="noreferrer"><Podcast size={16} /> Listen on Apple Podcasts</a>
         </div>
       </div>
     </section>

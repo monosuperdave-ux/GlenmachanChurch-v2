@@ -12,6 +12,7 @@ export const church = {
   facebook: 'https://www.facebook.com/glenmachan.church',
   youtube: 'https://www.youtube.com/@GLENMACHANdotORG',
   podcastSpotify: 'https://open.spotify.com/show/7kqu1oYnek7SPJJsBtFDhH',
+  podcastApple: 'https://podcasts.apple.com/gb/podcast/glenmachan-church-sermons/id6852419476',
 };
 
 // The Sunday morning minibus. Shown on Plan Your Visit, the homepage and the Christmas page.
