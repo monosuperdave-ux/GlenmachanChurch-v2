@@ -28,7 +28,7 @@ export default function Archive() {
           <h2 id="about-archive-title">A voice worth <span>hearing again.</span></h2>
           <div className="prose">
             <p>The late Pastor James A Connolly was a founding member of the Churches of God in Northern Ireland. He pastored at Strandtown, and then here at Glenmachan.</p>
-            <p>These sermons were preached between 1981 and 2000. They are shared with the blessing of his family.</p>
+            <p>These sermons were preached between 1981 and 2000.</p>
             <p>They come from old cassette tapes, so you may hear some hiss, and the sound changes from one tape to the next.</p>
           </div>
         </div>
@@ -56,7 +56,7 @@ export default function Archive() {
           <h2 id="thanks-title">Faithful <span>service.</span></h2>
           <div className="prose">
             <p>We can listen today because of two men who gave many hours of their time. The late Charlie Ives recorded these sermons on cassette, and John Boyde later converted the tapes and catalogued them.</p>
-            <p>We are grateful to them both for their hard work and faithful service, and to Pastor Connolly’s family for allowing us to share these sermons.</p>
+            <p>We are grateful to them both for their hard work and faithful service.</p>
           </div>
         </div>
       </section>
