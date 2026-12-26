@@ -75,6 +75,10 @@ export const pageMeta: Record<string, { title: string; description: string; imag
     title: `Sermons | ${SITE}`,
     description: 'Watch recent Sunday services, or listen to and download sermons from Glenmachan Church of God, East Belfast.',
   },
+  '/archive': {
+    title: `Pastor James A Connolly Sermon Archive | ${SITE}`,
+    description: 'Listen to sermons by the late Pastor James A Connolly, preached in East Belfast between 1981 and 2000. Free to play or download.',
+  },
   '/privacy': {
     title: `Privacy & Cookies | ${SITE}`,
     description: 'What the Glenmachan Church website collects, why, and what we do with it.',

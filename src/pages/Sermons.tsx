@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, Bell, Headphones, PlayCircle, Youtube } from 'lucide-react';
+import { Archive, ArrowRight, Bell, Headphones, PlayCircle, Youtube } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import PodcastSection from '@/components/PodcastSection';
 import { church } from '@/data/church';
 
@@ -120,6 +121,17 @@ export default function Sermons() {
       )}
 
       <PodcastSection />
+
+      <section className="page-section alt" aria-labelledby="archive-link-title">
+        <div className="container center-heading">
+          <div className="section-label"><Archive size={14} /> From our archive</div>
+          <h2 id="archive-link-title">Pastor James A <span>Connolly.</span></h2>
+          <p>Sermons by the late Pastor Connolly, from our old cassette recordings.</p>
+          <div className="page-hero-actions centered">
+            <Link className="button button-dark" to="/archive">Open the archive <ArrowRight size={16} /></Link>
+          </div>
+        </div>
+      </section>
 
       <section className="page-cta">
         <div className="container">

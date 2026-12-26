@@ -91,6 +91,7 @@ export default function Layout() {
               <li><Link to="/events">What’s on</Link></li>
               <li><Link to="/photos">Photos</Link></li>
               <li><Link to="/sermons">Sermons</Link></li>
+              <li><Link to="/archive">Sermon archive</Link></li>
               <li><Link to="/privacy">Privacy &amp; cookies</Link></li>
             </ul>
           </div>

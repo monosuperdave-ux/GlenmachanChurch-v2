@@ -239,6 +239,8 @@ a.activity-card:hover { border-color:var(--blue); transform:translateX(4px); }
 /* Sermons page: the podcast */
 .podcast-player { display:grid; grid-template-columns:260px 1fr; gap:36px; align-items:start; max-width:980px; margin:44px auto 0; padding:28px; background:#fff; border:1px solid var(--line); box-shadow:0 15px 25px rgba(20,37,52,.07); }
 .podcast-player > img { width:100%; height:auto; aspect-ratio:1; display:block; background:var(--light); }
+.archive-text > .section-label + h2 { margin-top:16px; }
+.podcast-player.no-image { grid-template-columns:1fr; max-width:780px; }
 .podcast-now h3 { font-family:'Playfair Display', serif; font-size:28px; line-height:1.25; color:var(--navy); }
 .podcast-now p { color:var(--slate); font-size:15px; line-height:1.7; margin-top:12px; }
 .podcast-now .podcast-meta { color:var(--navy); font-size:14px; font-weight:600; margin-top:8px; }
