@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { ArrowRight, Bell, PlayCircle, Youtube } from 'lucide-react';
+import { ArrowRight, Bell, Headphones, PlayCircle, Youtube } from 'lucide-react';
+import PodcastSection from '@/components/PodcastSection';
 import { church } from '@/data/church';
 
 // Recent services from the church YouTube channel. The list comes from /api/sermons
@@ -34,6 +35,11 @@ export default function Sermons() {
     return () => { cancelled = true; };
   }, []);
 
+  // Someone following a link to /sermons#listen: go back to it once the videos above have loaded
+  useEffect(() => {
+    if (videos.length && window.location.hash === '#listen') document.getElementById('listen')?.scrollIntoView();
+  }, [videos]);
+
   const play = (video: Video) => {
     setCurrent(video);
     setAutoplay(true);
@@ -49,13 +55,17 @@ export default function Sermons() {
       <section className="page-hero" aria-labelledby="sermons-title">
         <div className="hero-glow" />
         <div className="container page-hero-content">
-          <div className="eyebrow light"><span /> Watch again</div>
+          <div className="eyebrow light"><span /> Watch or listen</div>
           <h1 id="sermons-title">Our <em>sermons</em></h1>
-          <p className="hero-lede">Missed a Sunday, or want to hear a message again? Catch up on our recent services here.</p>
+          <p className="hero-lede">Missed a Sunday, or want to hear a message again? Watch our recent services, or listen to sermons wherever you are.</p>
+          <div className="page-hero-actions">
+            <a className="button button-orange" href="#watch"><Youtube size={16} /> Watch</a>
+            <a className="button button-ghost" href="#listen"><Headphones size={16} /> Listen</a>
+          </div>
         </div>
       </section>
 
-      <section className="page-section" aria-labelledby="watch-title">
+      <section className="page-section" id="watch" aria-labelledby="watch-title">
         <div className="container">
           <div className="center-heading">
             <div className="section-label"><Youtube size={14} /> {current ? 'Now showing' : 'Watch'}</div>
@@ -94,6 +104,8 @@ export default function Sermons() {
           </div>
         </section>
       )}
+
+      <PodcastSection />
 
       <section className="page-cta">
         <div className="container">

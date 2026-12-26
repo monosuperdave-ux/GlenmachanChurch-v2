@@ -73,7 +73,7 @@ export const pageMeta: Record<string, { title: string; description: string; imag
   },
   '/sermons': {
     title: `Sermons | ${SITE}`,
-    description: 'Watch recent Sunday services and messages from Glenmachan Church of God.',
+    description: 'Watch recent Sunday services, or listen to and download sermons from Glenmachan Church of God, East Belfast.',
   },
   '/privacy': {
     title: `Privacy & Cookies | ${SITE}`,

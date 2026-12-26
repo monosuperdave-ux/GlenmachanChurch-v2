@@ -17,7 +17,7 @@ export default function Privacy() {
 
       <section className="page-section">
         <div className="container narrow legal">
-          <p className="updated">Last updated: November 2026</p>
+          <p className="updated">Last updated: December 2026</p>
 
           <h2>Who we are</h2>
           <p>This website is run by {church.name}, a registered charity in Northern Ireland (charity number {church.charityNumber}), Glenmachan Road, Belfast, BT4 2NL. For any question about your information, contact the Church Office at <a href={`mailto:${church.email}`}>{church.email}</a> or {church.phone}.</p>
@@ -37,10 +37,11 @@ export default function Privacy() {
           </ul>
           <p>You can ask us at any time what information we hold about you, or ask us to correct or delete it, by contacting the Church Office. If you are unhappy with how we have handled your information, you can complain to the Information Commissioner’s Office at <a href="https://ico.org.uk" target="_blank" rel="noreferrer">ico.org.uk</a>.</p>
 
-          <h2>Videos, maps and Facebook</h2>
+          <h2>Videos, sermons, maps and Facebook</h2>
           <p>Some pages show content from other services. When these load, the service may set its own cookies or collect information about your visit, under its own privacy policy:</p>
           <ul>
             <li>YouTube videos (we use YouTube’s privacy-enhanced mode): <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google privacy policy</a></li>
+            <li>Sermon podcast on our Sermons page, hosted by Spotify: <a href="https://www.spotify.com/uk/legal/privacy-policy/" target="_blank" rel="noreferrer">Spotify privacy policy</a></li>
             <li>Google Maps: <a href="https://policies.google.com/privacy" target="_blank" rel="noreferrer">Google privacy policy</a></li>
             <li>Facebook posts on our homepage, shown using a service called Elfsight: <a href="https://elfsight.com/privacy-policy/" target="_blank" rel="noreferrer">Elfsight privacy policy</a> and <a href="https://www.facebook.com/privacy/policy/" target="_blank" rel="noreferrer">Meta privacy policy</a></li>
           </ul>
