@@ -81,12 +81,13 @@ export function parseFeed(xml: string): Episode[] {
 // What happened on the last read, for checking problems: see the X-Podcast-Feed header on /api/podcast
 export let feedNote = '';
 
-// Cloudflare keeps a good copy for 15 minutes, but never keeps an error. If the feed can't be
-// read, it is tried once more at a fresh address before giving up.
+// Spotify's servers can hold an old copy, or a "not found", at the plain address, so this asks at an
+// address that changes every 15 minutes and falls back to the plain one. Cloudflare keeps a good
+// copy for 15 minutes but never keeps an error.
 export async function loadEpisodes(): Promise<Episode[] | null> {
   const fresh = `${PODCAST_FEED}?t=${Math.floor(Date.now() / 900_000)}`;
   const notes: string[] = [];
-  for (const url of [PODCAST_FEED, fresh]) {
+  for (const url of [fresh, PODCAST_FEED]) {
     try {
       const res = await fetch(url, {
         headers: { Accept: 'application/rss+xml, application/xml, text/xml' },
