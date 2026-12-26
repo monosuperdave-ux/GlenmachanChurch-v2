@@ -13,6 +13,10 @@ type Video = { id: string; title: string; published: string };
 const UPLOADS_PLAYLIST = 'UUPbVdwA94cp7y8XfDK0yatA';
 const playerAllow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
 
+// How many Sundays to show at first, and how many more each time "Show more" is pressed.
+// Kept short so visitors don't have to scroll far to find the podcast below.
+const PAGE_SIZE = 4;
+
 const formatDate = (iso: string) =>
   new Date(iso).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
 
@@ -20,6 +24,7 @@ export default function Sermons() {
   const [videos, setVideos] = useState<Video[]>([]);
   const [current, setCurrent] = useState<Video | null>(null);
   const [autoplay, setAutoplay] = useState(false);
+  const [shown, setShown] = useState(PAGE_SIZE);
   const playerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
@@ -86,21 +91,30 @@ export default function Sermons() {
               <h2 id="recent-title">Choose a <span>Sunday.</span></h2>
               <p>The most recent services from our YouTube channel. Pick one to watch it above.</p>
             </div>
-            <ul className="sermon-grid">
-              {videos.map((v) => (
-                <li key={v.id}>
-                  <button type="button" className={current?.id === v.id ? 'sermon-tile is-playing' : 'sermon-tile'} onClick={() => play(v)} aria-label={`Watch ${v.title}`}>
-                    <span className="sermon-thumb">
-                      <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" decoding="async" width={320} height={180} />
-                      <PlayCircle size={34} aria-hidden="true" />
-                      {current?.id === v.id && <span className="sermon-badge">Now showing</span>}
-                    </span>
-                    <span className="sermon-title">{v.title}</span>
-                    <span className="sermon-date">Added {formatDate(v.published)}</span>
-                  </button>
-                </li>
-              ))}
+            <ul className="sermon-list">
+              {videos.slice(0, shown).map((v) => {
+                const isCurrent = current?.id === v.id;
+                return (
+                  <li key={v.id} className={isCurrent ? 'is-current' : undefined}>
+                    <button type="button" onClick={() => play(v)} aria-label={`Watch ${v.title}`} aria-current={isCurrent || undefined}>
+                      <span className="sermon-thumb">
+                        <img src={`https://i.ytimg.com/vi/${v.id}/mqdefault.jpg`} alt="" loading="lazy" decoding="async" width={320} height={180} />
+                        <PlayCircle size={28} aria-hidden="true" />
+                      </span>
+                      <span className="sermon-text">
+                        {isCurrent && <span className="sermon-badge">Now showing</span>}
+                        <strong>{v.title}</strong>
+                        <span className="sermon-date">Added {formatDate(v.published)}</span>
+                      </span>
+                    </button>
+                  </li>
+                );
+              })}
             </ul>
+            {videos.length > shown && (
+              <button type="button" className="button button-outline podcast-more" onClick={() => setShown(shown + PAGE_SIZE)}>Show more Sundays</button>
+            )}
+            <p className="sermon-listen">Prefer to listen? <a className="text-link" href="#listen"><Headphones size={16} aria-hidden="true" /> Go to our sermon podcast</a></p>
           </div>
         </section>
       )}
