@@ -695,6 +695,14 @@ const sermons: ArchiveSermon[] = [
     about: 'When to remember and when to forget. What to do with our successes, failures, sorrows and sins, so that the past helps us to serve God today.',
   },
   {
+    file: '0234-be-careful-what-you-abandon.mp3',
+    title: 'Be Careful What You Abandon',
+    date: '1987-03-22',
+    minutes: 54,
+    bible: 'Deuteronomy 31:24-30; 32:7',
+    about: 'It begins with an old golf putter that somebody threw away. A call to hold on to the message of the Bible, the power of the Holy Spirit and God’s moral law.',
+  },
+  {
     file: '0235-the-correction-of-a-king.mp3',
     title: 'The Correction of a King',
     date: '1987-03-29',
