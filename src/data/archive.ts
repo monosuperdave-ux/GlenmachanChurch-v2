@@ -3058,7 +3058,7 @@ const sermons: ArchiveSermon[] = [
   {
     file: '0458-issues-of-life-and-death.mp3',
     title: 'Issues of Life and Death',
-    date: '1992-04-12',
+    date: '1992-04-19',
     minutes: 34,
     bible: 'Ecclesiastes 3:1-2; Hebrews 2:9',
     about: 'Remembering that life is short can change how we live. Use it well, enjoy ordinary things and treat people kindly. Jesus has beaten death.',
