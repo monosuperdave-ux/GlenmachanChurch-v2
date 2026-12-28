@@ -13,6 +13,9 @@ export const church = {
   youtube: 'https://www.youtube.com/@GLENMACHANdotORG',
   podcastSpotify: 'https://open.spotify.com/show/7kqu1oYnek7SPJJsBtFDhH',
   podcastApple: 'https://podcasts.apple.com/gb/podcast/glenmachan-church-sermons/id6852419476',
+  // Pastor James A Connolly's sermon archive has its own podcast show.
+  archiveSpotify: 'https://open.spotify.com/show/2xQU9W3xQ1q9p7BF5b14bg',
+  archiveApple: 'https://podcasts.apple.com/gb/podcast/pastor-james-a-connolly-sermon-archive/id6853333556',
 };
 
 // The Sunday morning minibus. Shown on Plan Your Visit, the homepage and the Christmas page.

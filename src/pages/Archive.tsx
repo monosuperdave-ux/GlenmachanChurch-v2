@@ -1,7 +1,8 @@
-import { Archive as ArchiveIcon, ArrowRight, Headphones, Heart } from 'lucide-react';
+import { Archive as ArchiveIcon, ArrowRight, Headphones, Heart, Podcast } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SermonBrowser from '@/components/SermonBrowser';
 import { archiveSermons } from '@/data/archive';
+import { church } from '@/data/church';
 
 // Sermons by the late Pastor James A Connolly, from the church's old cassette recordings.
 // The list is in src/data/archive.ts. The sound files are in Cloudflare storage and are
@@ -47,6 +48,10 @@ export default function Archive() {
             searchHint="Title, year or Bible book"
             noMatches="No sermons match that. Try a word from the title, a year or a book of the Bible."
           />
+          <div className="page-hero-actions centered podcast-apps">
+            <a className="button button-dark" href={church.archiveSpotify} target="_blank" rel="noreferrer"><Headphones size={16} /> Listen on Spotify</a>
+            <a className="button button-dark" href={church.archiveApple} target="_blank" rel="noreferrer"><Podcast size={16} /> Listen on Apple Podcasts</a>
+          </div>
         </div>
       </section>
 
