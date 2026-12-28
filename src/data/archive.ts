@@ -3639,6 +3639,14 @@ const sermons: ArchiveSermon[] = [
     about: 'Why should Christians be baptised? Being baptised in the name of Jesus is how we show that we follow him.',
   },
   {
+    file: '0579-pentecost-sunday.mp3',
+    title: 'Pentecost Sunday',
+    date: '1995-06-04',
+    minutes: 35,
+    bible: 'Mark 1:7-11',
+    about: 'The Holy Spirit came down on Jesus like a dove when he was baptised. The same Spirit came to stay, and everyone is invited to be filled.',
+  },
+  {
     file: '0582-divine-love-bestowed-upon-us.mp3',
     title: 'Divine Love Bestowed upon Us',
     date: '1995-07-02',
@@ -3679,6 +3687,14 @@ const sermons: ArchiveSermon[] = [
     about: 'What should a caring church be like? It helps people in need, tells others about Jesus, worships God and watches for his return.',
   },
   {
+    file: '0588-disturbance-in-the-house.mp3',
+    title: 'Disturbance in the House',
+    date: '1995-08-20',
+    minutes: 28,
+    bible: 'Mark 2:1-12',
+    about: 'Four friends open up a roof to bring a man to Jesus. When God is at work things may be disturbed, but he can turn troubles into triumphs.',
+  },
+  {
     file: '0590-what-to-do-when-confronted-behind-closed-doors.mp3',
     title: 'What to Do When Confronted Behind Closed Doors',
     date: '1995-08-27',
@@ -3709,6 +3725,14 @@ const sermons: ArchiveSermon[] = [
     minutes: 37,
     bible: 'Revelation 2:1-7',
     about: 'The church at Ephesus did many good things, but lost its first love. Remember, repent and return.',
+  },
+  {
+    file: '0596-abraham-man-of-prayer.mp3',
+    title: 'Abraham: Man of Prayer',
+    date: '1995-10-15',
+    minutes: 38,
+    bible: '',
+    about: 'Abraham’s prayers brought blessing to himself, his family, his nation and the world. A church that prays can hope for revival.',
   },
   {
     file: '0597-being-ready-for-the-lords-return.mp3',
