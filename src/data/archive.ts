@@ -117,7 +117,7 @@ const sermons: ArchiveSermon[] = [
     date: '1982-02-26',
     minutes: 41,
     bible: 'Revelation 1:4-6',
-    about: 'The first of four studies. It compares the priesthood of Aaron with that of Melchizedek, and looks at the priesthood that all believers share.',
+    about: 'The first of five studies. It compares the priesthood of Aaron with that of Melchizedek, and looks at the priesthood that all believers share.',
   },
   {
     file: '0024-a-kingdom-of-priests-2.mp3',
@@ -125,7 +125,16 @@ const sermons: ArchiveSermon[] = [
     date: '1982-03-19',
     minutes: 37,
     bible: '1 Peter 2:5, 9',
-    about: 'The second of four studies. Christians are living stones built into a spiritual house, and priests called to offer God their worship.',
+    about: 'The second of five studies. Christians are living stones built into a spiritual house, and priests called to offer God their worship.',
+  },
+  {
+    file: '9035-a-kingdom-of-priests-5.mp3',
+    title: 'A Kingdom of Priests 5',
+    date: '1982-03-22',
+    dateNote: 'Date unknown, likely March or April 1982',
+    minutes: 24,
+    bible: '1 Peter 2:9; John 4:23-24; 1 Corinthians 6:19-20',
+    about: 'The fifth study. Praise should be seen and heard, and worship should follow the Bible and the Holy Spirit. The end of the recording is missing.',
   },
   {
     file: '0027-if-ye-will-ask-of-the-father.mp3',
@@ -5775,15 +5784,6 @@ const sermons: ArchiveSermon[] = [
     minutes: 33,
     bible: 'Philippians 1:12-18',
     about: 'Paul in prison, and three wrong ideas about suffering, the first churches and the leaders God sends. The end of the recording is missing.',
-  },
-  {
-    file: '9035-a-kingdom-of-priests-5.mp3',
-    title: 'A Kingdom of Priests 5',
-    date: '9999-12-31',
-    dateNote: 'Date unknown',
-    minutes: 24,
-    bible: '1 Peter 2:9; John 4:23-24; 1 Corinthians 6:19-20',
-    about: 'The fifth study. Praise should be seen and heard, and worship should follow the Bible and the Holy Spirit. The end of the recording is missing.',
   },
   {
     file: '9037-why-baptism-matters.mp3',
