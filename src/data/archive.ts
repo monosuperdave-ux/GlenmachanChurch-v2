@@ -8,6 +8,7 @@ type ArchiveSermon = {
   file: string;
   title: string;
   date: string; // YYYY-MM-DD
+  dateNote?: string; // shown instead of the date when it isn’t known; `date` then only sets the place in the list
   minutes: number;
   bible: string;
   about: string;
@@ -5237,6 +5238,7 @@ export const archiveSermons: Episode[] = sermons.map((s) => ({
   title: s.title,
   speaker: 'Pastor James A Connolly',
   date: s.date,
+  dateNote: s.dateNote,
   series: '',
   bible: s.bible,
   description: s.about ? [s.about] : [],

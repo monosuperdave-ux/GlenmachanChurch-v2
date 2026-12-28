@@ -10,6 +10,9 @@ const PAGE_SIZE = 8;
 const formatDate = (date: string) =>
   date ? new Date(`${date}T12:00:00`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
 
+// Some old recordings have no known date, so they carry a note to show instead
+const dateText = (e: Episode) => e.dateNote ?? formatDate(e.date);
+
 const plain = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'");
 
 type Props = {
@@ -51,7 +54,7 @@ export default function SermonBrowser({ episodes, downloadLink, searchHint, noMa
     const words = plain(query).split(/\s+/).filter(Boolean);
     if (!words.length) return episodes;
     return episodes.filter((e) => {
-      const text = plain([e.title, e.speaker, e.series, e.bible, formatDate(e.date), ...e.description].join(' '));
+      const text = plain([e.title, e.speaker, e.series, e.bible, dateText(e), ...e.description].join(' '));
       return words.every((word) => text.includes(word));
     });
   }, [episodes, query]);
@@ -63,7 +66,7 @@ export default function SermonBrowser({ episodes, downloadLink, searchHint, noMa
           {current.image && <img src={current.image} alt="" width={260} height={260} loading="lazy" decoding="async" />}
           <div className="podcast-now">
             <h3>{current.title}</h3>
-            <p className="podcast-meta">{[current.speaker, formatDate(current.date), current.minutes ? `${current.minutes} minutes` : ''].filter(Boolean).join(' · ')}</p>
+            <p className="podcast-meta">{[current.speaker, dateText(current), current.minutes ? `${current.minutes} minutes` : ''].filter(Boolean).join(' · ')}</p>
             {current.bible && <p className="podcast-bible"><BookOpen size={15} aria-hidden="true" /> {current.bible}</p>}
             {current.series && <p className="podcast-series">Series: {current.series}</p>}
             {current.description.map((text) => <p key={text}>{text}</p>)}
@@ -104,7 +107,7 @@ export default function SermonBrowser({ episodes, downloadLink, searchHint, noMa
                     </button>
                     <div>
                       <strong>{e.title}</strong>
-                      <span>{[e.speaker, formatDate(e.date), e.minutes ? `${e.minutes} min` : ''].filter(Boolean).join(' · ')}</span>
+                      <span>{[e.speaker, dateText(e), e.minutes ? `${e.minutes} min` : ''].filter(Boolean).join(' · ')}</span>
                       {e.bible && <span>{e.bible}</span>}
                     </div>
                     <a className="podcast-download" href={downloadLink(e)} download aria-label={`Download ${e.title}`} title="Download"><Download size={18} /></a>

@@ -12,6 +12,7 @@ export type Episode = {
   title: string;
   speaker: string;
   date: string; // YYYY-MM-DD
+  dateNote?: string; // shown instead of the date when it isn’t known (Connolly archive only)
   series: string;
   bible: string;
   description: string[]; // paragraphs of plain text
