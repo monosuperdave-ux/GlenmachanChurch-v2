@@ -10,6 +10,8 @@
 //   day they went online, because podcast apps insist on a date.
 // - Each sermon's `guid` is its file number. Never change those, or people's
 //   apps will list the sermon twice.
+// - The `?v=` on each sound file is its size. If a recording is replaced, its size in
+//   src/data/archiveSizes.json changes, and the podcast apps know to fetch it again.
 // ─────────────────────────────────────────────────────────────
 
 import { archiveSermons } from '../src/data/archive';
@@ -48,7 +50,7 @@ const items = () =>
 <description>${safe(about.map((p) => `<p>${safe(p)}</p>`).join(''))}</description>
 <guid isPermaLink="false">glenmachan-connolly-${file.slice(0, 4)}</guid>
 <pubDate>${new Date(`${day}T12:00:00Z`).toUTCString()}</pubDate>
-<enclosure url="${SITE}/api/archive/${file}" length="${bytes}" type="audio/mpeg"/>
+<enclosure url="${SITE}/api/archive/${file}?v=${bytes}" length="${bytes}" type="audio/mpeg"/>
 <itunes:duration>${seconds}</itunes:duration>
 <itunes:episode>${i + 1}</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
