@@ -40,7 +40,7 @@ export default function Archive() {
           <div className="center-heading">
             <div className="section-label"><Headphones size={14} /> Listen</div>
             <h2 id="archive-listen-title">The <span>recordings.</span></h2>
-            <p>Listen here, or download a sermon to keep. It’s all free, and we’ll be adding more.</p>
+            <p>Listen here, or download a sermon to keep. It’s all free.</p>
           </div>
           <SermonBrowser
             episodes={archiveSermons}
