@@ -28,7 +28,7 @@ export default function Archive() {
           <h2 id="about-archive-title">A voice worth <span>hearing again.</span></h2>
           <div className="prose">
             <p>The late Pastor James A Connolly was a founding member of the Churches of God in Northern Ireland. He pastored at Strandtown, and then here at Glenmachan.</p>
-            <p>These sermons were preached between 1981 and 2000.</p>
+            <p>These sermons were preached between 1981 and 2005.</p>
             <p>They come from old cassette tapes, so you may hear some hiss, and the sound changes from one tape to the next.</p>
           </div>
         </div>
