@@ -50,7 +50,9 @@ const handle = async ({ request, env, params }: Context) => {
     }
 
     // Players ask for a piece at a time so people can jump about in the sermon
-    const file = await env.ARCHIVE.get(name, { range: request.headers });
+    // The storage very occasionally trips up, so give it a second try
+    const fetchFile = () => env.ARCHIVE!.get(name, { range: request.headers });
+    const file = await fetchFile().catch(fetchFile);
     if (!file?.body) return notAvailable(404);
     headers.set('ETag', file.httpEtag);
 
