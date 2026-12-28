@@ -6059,6 +6059,14 @@ const sermons: ArchiveSermon[] = [
     about: 'Our old nature fights against our new life in Christ. Communion, remembering our baptism and looking for Jesus to return all help us.',
   },
   {
+    file: '0905-the-godhead-part-1.mp3',
+    title: 'The Godhead, Part 1',
+    date: '2002-09-29',
+    minutes: 55,
+    bible: 'Deuteronomy 6:4; 2 Corinthians 5:19',
+    about: 'The first of eight studies. What different churches believe about God. The sermon says there is one God, and that Jesus is God in human form.',
+  },
+  {
     file: '0906-the-godhead-part-2.mp3',
     title: 'The Godhead, Part 2',
     date: '2002-10-13',
@@ -6129,6 +6137,14 @@ const sermons: ArchiveSermon[] = [
     minutes: 40,
     bible: 'Acts 7:54-60',
     about: 'Stephen saw Jesus standing at the right hand of God. The sermon says this shows God’s power, with Jesus as both man and God.',
+  },
+  {
+    file: '0915-spiritual-warfare.mp3',
+    title: 'Spiritual Warfare',
+    date: '2003-03-03',
+    minutes: 27,
+    bible: 'Psalm 149:5-9; Hebrews 4:12',
+    about: 'God gives Christians weapons for their spiritual battles: worship, and the Bible, his two-edged sword. The start of the recording is missing.',
   },
   {
     file: '0916-one-faith-one-baptism.mp3',
