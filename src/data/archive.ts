@@ -3056,6 +3056,14 @@ const sermons: ArchiveSermon[] = [
     about: 'Hiding our sin never works, as people in the Bible found out. But Jesus forgives everyone who comes to him and owns up.',
   },
   {
+    file: '0458-issues-of-life-and-death.mp3',
+    title: 'Issues of Life and Death',
+    date: '1992-04-12',
+    minutes: 34,
+    bible: 'Ecclesiastes 3:1-2; Hebrews 2:9',
+    about: 'Remembering that life is short can change how we live. Use it well, enjoy ordinary things and treat people kindly. Jesus has beaten death.',
+  },
+  {
     file: '0459-the-essence-of-life-and-death.mp3',
     title: 'The Essence of Life and Death',
     date: '1992-04-19',
@@ -3086,6 +3094,14 @@ const sermons: ArchiveSermon[] = [
     minutes: 35,
     bible: 'Matthew 15:29-39; Psalm 103:8-14',
     about: 'Jesus cares about people who are hungry, ill or troubled. Feed the hungry, pray for the sick, and bring your own needs to him.',
+  },
+  {
+    file: '0464-the-rock-and-the-river.mp3',
+    title: 'The Rock and the River',
+    date: '1992-06-07',
+    minutes: 36,
+    bible: 'John 7:37-39; Isaiah 32:2; 1 Corinthians 10:1-4; Exodus 17:1-7; Numbers 20:7-12',
+    about: 'The Old Testament calls God a rock and a river. Jesus is both, and anyone who is thirsty for God can come to him and ask.',
   },
   {
     file: '0465-enoch-patriarch-of-faith-and-mystery.mp3',
@@ -3568,6 +3584,15 @@ const sermons: ArchiveSermon[] = [
     about: 'Life is busy, short and uncertain. Use your time well, and make your plans with God, saying ‘if the Lord wills’.',
   },
   {
+    file: '0527-the-comforter-has-come.mp3',
+    title: 'The Comforter Has Come',
+    date: '1994-05-12',
+    dateNote: 'Date uncertain, May 1994',
+    minutes: 36,
+    bible: 'John 14:16; John 7:37-39',
+    about: 'A Pentecost sermon on the Holy Spirit, the Comforter. He is like the wind: a mystery, beyond our control, with great power. Pentecost is for today.',
+  },
+  {
     file: '0528-unrighteous-riches.mp3',
     title: 'Unrighteous Riches',
     date: '1994-05-22',
@@ -3598,6 +3623,14 @@ const sermons: ArchiveSermon[] = [
     minutes: 39,
     bible: 'James 5:13',
     about: 'Good times and bad times come to us all. When you’re in trouble, pray; when you’re happy, sing. God is the same in both.',
+  },
+  {
+    file: '0532-did-my-creator-really-become-my-saviour.mp3',
+    title: 'Did My Creator Really Become My Saviour',
+    date: '1994-06-26',
+    minutes: 37,
+    bible: 'Revelation 4:1-11; Revelation 5:1-9',
+    about: 'Is the God who made the world the same God who saves it? There is only one God, and he became a man in Jesus so that he could die for our sins.',
   },
   {
     file: '0533-the-power-of-prayer.mp3',
