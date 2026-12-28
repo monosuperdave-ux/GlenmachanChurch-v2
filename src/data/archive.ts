@@ -6248,6 +6248,15 @@ const sermons: ArchiveSermon[] = [
     about: 'The birth of Jesus and his rising from the dead were both miracles. He never sinned, so he could die for us, and death could not hold him.',
   },
   {
+    file: '0928-the-kingdom-suffers-violence.mp3',
+    title: 'The Kingdom Suffers Violence',
+    date: '9999-12-31',
+    dateNote: 'Date unknown',
+    minutes: 39,
+    bible: 'Matthew 11:12',
+    about: 'Satan has always fought against God’s kingdom, but Jesus will win. Stand up to evil and live for God. The start of the recording is missing.',
+  },
+  {
     file: '0930-what-the-bible-teaches-about-hell.mp3',
     title: 'What the Bible Teaches About Hell',
     date: '9999-12-31',
