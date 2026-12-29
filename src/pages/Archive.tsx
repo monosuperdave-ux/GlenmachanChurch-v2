@@ -66,6 +66,17 @@ export default function Archive() {
         </div>
       </section>
 
+      <section className="page-section alt" aria-labelledby="mccullough-link-title">
+        <div className="container center-heading">
+          <div className="section-label"><ArchiveIcon size={14} /> Also in our archive</div>
+          <h2 id="mccullough-link-title">Pastor Eric <span>McCullough.</span></h2>
+          <p>Sermons by the late Pastor McCullough, who served alongside Pastor Connolly.</p>
+          <div className="page-hero-actions centered">
+            <Link className="button button-dark" to="/archive/mccullough">Hear his sermons <ArrowRight size={16} /></Link>
+          </div>
+        </div>
+      </section>
+
       <section className="page-cta">
         <div className="container">
           <h2>Looking for something <span>more recent?</span></h2>

@@ -79,6 +79,10 @@ export const pageMeta: Record<string, { title: string; description: string; imag
     title: `Pastor James A Connolly Sermon Archive | ${SITE}`,
     description: 'Listen to sermons by the late Pastor James A Connolly, preached in East Belfast between 1981 and 2005. Free to play or download.',
   },
+  '/archive/mccullough': {
+    title: `Pastor Eric McCullough Sermon Archive | ${SITE}`,
+    description: 'Listen to sermons by the late Pastor Eric McCullough, preached between 1999 and 2001. Free to play or download.',
+  },
   '/privacy': {
     title: `Privacy & Cookies | ${SITE}`,
     description: 'What the Glenmachan Church website collects, why, and what we do with it.',

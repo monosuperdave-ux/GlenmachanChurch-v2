@@ -7,6 +7,7 @@ import ChurchLife from './pages/ChurchLife';
 import FamilyCareInCancer from './pages/FamilyCareInCancer';
 import Sermons from './pages/Sermons';
 import Archive from './pages/Archive';
+import McCullough from './pages/McCullough';
 import Privacy from './pages/Privacy';
 import SayTheirName from './pages/SayTheirName';
 import SonshineClub from './pages/SonshineClub';
@@ -38,6 +39,7 @@ export default function App() {
           <Route path="family-care-in-cancer" element={<FamilyCareInCancer />} />
           <Route path="sermons" element={<Sermons />} />
           <Route path="archive" element={<Archive />} />
+          <Route path="archive/mccullough" element={<McCullough />} />
           <Route path="privacy" element={<Privacy />} />
           <Route path="say-their-name" element={<SayTheirName />} />
           <Route path="sonshine-club" element={<SonshineClub />} />
