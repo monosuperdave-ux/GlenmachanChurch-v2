@@ -81,7 +81,7 @@ export const pageMeta: Record<string, { title: string; description: string; imag
   },
   '/archive/mccullough': {
     title: `Pastor Eric McCullough Sermon Archive | ${SITE}`,
-    description: 'Listen to sermons by the late Pastor Eric McCullough, preached between 1999 and 2001. Free to play or download.',
+    description: 'Listen to sermons by the late Pastor Eric McCullough, who served at Strandtown and Glenmachan. Free to play or download.',
   },
   '/privacy': {
     title: `Privacy & Cookies | ${SITE}`,

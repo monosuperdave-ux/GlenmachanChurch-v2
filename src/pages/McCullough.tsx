@@ -29,7 +29,6 @@ export default function McCullough() {
           <h2 id="about-mccullough-title">Much loved, <span>much respected.</span></h2>
           <div className="prose">
             <p>The late Pastor Eric McCullough served alongside <Link to="/archive">Pastor James A Connolly</Link> at both Strandtown and Glenmachan. He was a faithful servant and, like Pastor Connolly, much loved and respected.</p>
-            <p>These sermons were preached between 1999 and 2001.</p>
           </div>
         </div>
       </section>
@@ -44,8 +43,8 @@ export default function McCullough() {
           <SermonBrowser
             episodes={mcculloughSermons}
             downloadLink={(e) => `${e.audio}?download=1`}
-            searchHint="Title, year or Bible book"
-            noMatches="No sermons match that. Try a word from the title, a year or a book of the Bible."
+            searchHint="Title or Bible book"
+            noMatches="No sermons match that. Try a word from the title or a book of the Bible."
           />
         </div>
       </section>
