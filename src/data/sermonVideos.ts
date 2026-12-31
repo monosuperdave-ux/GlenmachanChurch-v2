@@ -72,4 +72,24 @@ export const sermonVideos: SermonVideo[] = [
     bible: 'Acts 2:14-41',
     about: 'Peter’s answer on the day of Pentecost, and why it still matters: repent, be baptised, and receive the gift of the Holy Spirit.',
   },
+  {
+    id: 'aP3eI94kUV0', title: 'Praise That Gives God Glory', speaker: 'Pastor Peter Comfort', date: '2026-09-27', minutes: 34,
+    bible: 'Psalm 50:22-23', series: GLORY, part: 2,
+    about: 'Praise equals glory. The Psalms and Paul’s letters show how praise and thanksgiving bring glory to God, on the mountain top and in the valley.',
+  },
+  {
+    id: '2ENmleBi-3U', title: 'What Is Our Chief End?', speaker: 'Pastor Peter Comfort', date: '2026-09-20', minutes: 35,
+    bible: '1 Corinthians 10:31', series: GLORY, part: 1,
+    about: 'Man’s chief end is to glorify God, and to enjoy Him forever. The theme of God’s glory, from the Psalms to the worship of Revelation.',
+  },
+  {
+    id: 'U9zcJvU5uxI', title: 'A Plan and Purpose for You', speaker: 'Pastor Peter Comfort', date: '2026-09-13', minutes: 35,
+    bible: 'Matthew 22:35-40',
+    about: 'What has the church been called to do? Five things to remember: magnify, mission, membership, maturity and ministry.',
+  },
+  {
+    id: '_xEtUsWdkiU', title: 'A Place and Position for You', speaker: 'Pastor Peter Comfort', date: '2026-09-06', minutes: 41, noListen: true,
+    bible: '1 Corinthians 12:1-18',
+    about: 'The church is one body with many parts, and nobody is here by accident. Stop worrying, start working, and grow where you are planted.',
+  },
 ];
