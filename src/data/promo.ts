@@ -224,6 +224,26 @@ export const promos: Promo[] = [
   },
   {
     show: true,
+    label: 'This Sunday · Two services',
+    title: 'Sunday 3 January: morning and evening services',
+    when: 'Sunday 3 January · 11:00am and 6:00pm',
+    where: 'Glenmachan Church of God',
+    cost: 'Everyone welcome',
+    description:
+      'Start the first Sunday of 2027 with us. In the morning Pastor Peter Comfort will be preaching on “Release, Rest and Reach”, and in the evening David Cosgrove will be speaking on “God Is Love and Love Never Fails”. Come to one or both. If you can’t be with us in the morning, you can watch that service live on our YouTube channel.',
+    details: [
+      { name: 'Morning, 11:00am', detail: 'Pastor Peter Comfort, “Release, Rest and Reach”, in the Main Church' },
+      { name: 'Evening, 6:00pm', detail: 'David Cosgrove, “God Is Love and Love Never Fails”, in the coffee bar' },
+    ],
+    image: '/images/events/sunday-services-2027-01-03.webp',
+    imageAlt: 'Sunday 3 January poster, with a drawing of the church in the snow. Morning service, 11am, Main Church: Release, Rest and Reach, Pastor Peter Comfort. Evening service, 6pm, the coffee bar: God Is Love and Love Never Fails, David Cosgrove. Everyone welcome.',
+    buttonText: 'Plan your visit',
+    buttonLink: '/plan-your-visit',
+    date: '2027-01-03',
+    hideAfter: '2027-01-03',
+  },
+  {
+    show: true,
     label: 'New Year · Prayer',
     title: 'Week of Prayer: begin 2027 together',
     when: 'Monday 4 – Saturday 9 January',
