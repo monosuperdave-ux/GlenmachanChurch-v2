@@ -73,7 +73,7 @@ export const pageMeta: Record<string, { title: string; description: string; imag
   },
   '/sermons': {
     title: `Sermons | ${SITE}`,
-    description: 'Watch recent Sunday services, or listen to and download sermons from Glenmachan Church of God, East Belfast.',
+    description: 'Watch sermons and recent full services, or listen to our podcast, from Glenmachan Church of God, East Belfast.',
   },
   '/archive': {
     title: `Pastor James A Connolly Sermon Archive | ${SITE}`,

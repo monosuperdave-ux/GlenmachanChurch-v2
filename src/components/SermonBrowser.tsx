@@ -15,14 +15,18 @@ const dateText = (e: Episode) => e.dateNote ?? formatDate(e.date);
 
 const plain = (s: string) => s.toLowerCase().replace(/[’‘]/g, "'");
 
+// Another part of the page asking for a sermon to be played. `n` goes up each time, so asking twice works.
+export type PlayRequest = { id: string; n: number };
+
 type Props = {
   episodes: Episode[];
   downloadLink: (episode: Episode) => string;
   searchHint: string;
   noMatches: string;
+  request?: PlayRequest | null;
 };
 
-export default function SermonBrowser({ episodes, downloadLink, searchHint, noMatches }: Props) {
+export default function SermonBrowser({ episodes, downloadLink, searchHint, noMatches, request }: Props) {
   const [picked, setPicked] = useState<Episode | null>(null);
   const [playing, setPlaying] = useState(false);
   const [query, setQuery] = useState('');
@@ -38,6 +42,16 @@ export default function SermonBrowser({ episodes, downloadLink, searchHint, noMa
     startNow.current = false;
     audioRef.current?.play().catch(() => { /* the visitor can press play instead */ });
   }, [picked]);
+
+  // Play the sermon another part of the page asked for
+  useEffect(() => {
+    const wanted = request && episodes.find((e) => e.id === request.id);
+    if (!wanted) return;
+    startNow.current = true;
+    setPicked({ ...wanted });
+    // Only when a new request arrives, not when the list reloads
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [request]);
 
   const choose = (episode: Episode) => {
     if (episode.id === current?.id) {

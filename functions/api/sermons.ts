@@ -1,14 +1,19 @@
 // ─────────────────────────────────────────────────────────────
 // Cloudflare Pages Function: GET /api/sermons
 //
-// Reads the church YouTube channel's free public feed (the 15 most recent
-// videos) and returns them as a simple list for the Sermons page.
+// Reads the church YouTube channel's free public feeds (the 15 most recent
+// videos, and the 15 most recent livestreams) and returns them as one simple
+// list for the Sermons page. Asking for both means full services still show
+// after a batch of sermon videos has been made public.
 // No API key or account needed. Cloudflare keeps a copy for 30 minutes,
 // so YouTube is asked at most a couple of times an hour.
 // ─────────────────────────────────────────────────────────────
 
 const CHANNEL_ID = 'UCPbVdwA94cp7y8XfDK0yatA'; // Glenmachan Church of God
-const FEED = `https://www.youtube.com/feeds/videos.xml?channel_id=${CHANNEL_ID}`;
+const FEEDS = [
+  `https://www.youtube.com/feeds/videos.xml?channel_id=${CHANNEL_ID}`,
+  `https://www.youtube.com/feeds/videos.xml?playlist_id=UULV${CHANNEL_ID.slice(2)}`,
+];
 
 type Video = { id: string; title: string; published: string };
 
@@ -34,13 +39,11 @@ const decode = (s: string) =>
     .replace(/&gt;/g, '>')
     .replace(/&amp;/g, '&');
 
-export const onRequestGet = async () => {
+const readFeed = async (feed: string): Promise<Video[]> => {
   try {
-    const res = await fetch(FEED, { cf: { cacheTtl: 1800, cacheEverything: true } } as RequestInit);
-    if (!res.ok) return json({ ok: false, videos: [] }, 502);
-
-    const xml = await res.text();
-    const videos: Video[] = xml
+    const res = await fetch(feed, { cf: { cacheTtl: 1800, cacheEverything: true } } as RequestInit);
+    if (!res.ok) return [];
+    return (await res.text())
       .split('<entry>')
       .slice(1)
       .map((entry) => ({
@@ -49,9 +52,14 @@ export const onRequestGet = async () => {
         published: pick(entry, 'published'),
       }))
       .filter((v) => /^[\w-]{11}$/.test(v.id) && v.title);
-
-    return json({ ok: true, videos });
   } catch {
-    return json({ ok: false, videos: [] }, 502);
+    return [];
   }
+};
+
+export const onRequestGet = async () => {
+  const lists = await Promise.all(FEEDS.map(readFeed));
+  const videos = [...new Map(lists.flat().map((v) => [v.id, v])).values()]
+    .sort((a, b) => b.published.localeCompare(a.published));
+  return videos.length ? json({ ok: true, videos }) : json({ ok: false, videos: [] }, 502);
 };
