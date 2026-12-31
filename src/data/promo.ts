@@ -224,6 +224,27 @@ export const promos: Promo[] = [
   },
   {
     show: true,
+    label: 'New Year · Prayer',
+    title: 'Week of Prayer: begin 2027 together',
+    when: 'Monday 4 – Saturday 9 January',
+    where: 'The Boardroom, main church building, Glenmachan Church of God',
+    description:
+      'Before the year gets busy, we’re setting aside a week to pray together. We’ll be bringing our church families, our church departments and our community to God, thanking Him for the year behind us and asking Him to lead us through the one ahead. Come for ten minutes or the full two hours, and pray out loud or simply sit quietly and pray in your heart. Everyone is welcome.',
+    details: [
+      { name: 'Evenings, 7:00pm – 9:00pm', detail: 'Monday 4, Wednesday 6 and Friday 8 January' },
+      { name: 'Mornings, 7:00am – 9:00am', detail: 'Tuesday 5, Thursday 7 and Saturday 9 January' },
+      { name: 'Midweek prayer', detail: 'On Wednesday 6 January this takes the place of our usual 7:30pm Prayer Meeting' },
+      { name: 'Can’t make it?', detail: 'Send us your prayer request and we will pray for it' },
+    ],
+    image: '/images/events/week-of-prayer-2027.webp',
+    imageAlt: 'Week of Prayer poster: begin 2027 together, Monday 4 to Saturday 9 January. Evenings 7pm to 9pm on Monday, Wednesday and Friday. Mornings 7am to 9am on Tuesday, Thursday and Saturday. “Devote yourselves to prayer, being watchful and thankful”, Colossians 4:2. The Boardroom, main church building. Come for ten minutes or the full two hours. Everyone welcome.',
+    buttonText: 'Send a prayer request',
+    buttonLink: '/?reason=prayer#contact',
+    date: '2027-01-04',
+    hideAfter: '2027-01-09',
+  },
+  {
+    show: true,
     label: 'For men · Prayer',
     title: 'East Belfast Men’s Prayer Walk',
     when: 'Tuesday 12 January · 7:00pm – 8:15pm',
