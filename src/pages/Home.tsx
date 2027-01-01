@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight,
+  BookOpen,
   Bus,
   CalendarDays,
   Check,
@@ -27,6 +28,7 @@ import Fireworks from '@/components/Fireworks';
 import { groups, type CategoryId } from '@/data/churchLife';
 import { church } from '@/data/church';
 import { livePromos } from '@/data/promo';
+import { bibleRead } from '@/data/bibleRead';
 
 // Homepage "Life at Glenmachan" cards. The group names come from src/data/churchLife.ts
 const activities: { title: string; categories: CategoryId[]; link: string; tone: string }[] = [
@@ -39,6 +41,7 @@ const namesFor = (cats: CategoryId[]) => groups.filter((g) => cats.includes(g.ca
 
 export default function Home() {
   const [next, ...later] = livePromos();
+  const { today: reading } = bibleRead();
   const season = currentSeason();
   const christmas = season === 'christmas';
   const [playKey, setPlayKey] = useState(0);
@@ -148,6 +151,18 @@ export default function Home() {
               )}
             </p>
             <Link className="events-banner-link" to="/events">See what’s on <ArrowRight size={16} /></Link>
+          </div>
+        </section>
+
+        {/* BIG BIBLE READ strip: today's reading, from src/data/bibleRead.ts */}
+        <section className="events-banner bbr-strip" aria-label="Big Bible Read 2027">
+          <div className="container events-banner-inner">
+            <BookOpen size={20} aria-hidden="true" />
+            <p>
+              <strong>Big Bible Read 2027</strong>
+              <span> · {reading ? `Today: ${reading.passages.join(' and ')}` : 'Reading the whole Bible together in a year'}</span>
+            </p>
+            <Link className="events-banner-link" to="/big-bible-read">Read along with us <ArrowRight size={16} /></Link>
           </div>
         </section>
 

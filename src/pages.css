@@ -531,3 +531,48 @@ a.activity-card:hover { border-color:var(--blue); transform:translateX(4px); }
 @media (prefers-reduced-motion:reduce) {
   .stage-video img, .stage-play, .watch-thumb { transition:none; }
 }
+
+/* Big Bible Read (Jan 2027) */
+.bbr-hero { display:grid; grid-template-columns:1.25fr .75fr; gap:60px; align-items:center; }
+.bbr-today { background:#fff; color:var(--navy); border-top:5px solid var(--orange); border-radius:12px; padding:32px 30px; box-shadow:0 20px 40px rgba(0,0,0,.22); }
+.bbr-date { margin-top:14px; color:var(--slate); font-size:15px; line-height:1.6; font-weight:600; }
+.bbr-passages { margin-top:8px; font-family:'Playfair Display', serif; font-weight:700; font-size:32px; line-height:1.25; }
+.bbr-passages span { display:block; }
+.bbr-today-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+.bbr-note { margin-top:16px; color:var(--slate); font-size:15px; }
+.bbr-plan { display:grid; grid-template-columns:1fr 380px; gap:48px; align-items:start; margin-top:38px; }
+.bbr-plan.no-graphic { grid-template-columns:1fr; }
+.bbr-days { list-style:none; margin:0; padding:0; columns:2; column-gap:14px; }
+.bbr-days li { break-inside:avoid; display:flex; margin-bottom:8px; background:#fff; border:1px solid var(--line); border-left:4px solid transparent; transition:border-color .2s; }
+.bbr-days a { display:flex; align-items:center; min-height:46px; color:var(--navy); font-size:14px; font-weight:600; }
+.bbr-days .bbr-read { flex:1; gap:10px; padding:8px 8px 8px 12px; }
+.bbr-days .bbr-listen { flex:0 0 auto; gap:6px; padding:8px 12px; border-left:1px solid var(--line); color:var(--blue-dark); font-size:12px; font-weight:700; }
+.bbr-days a:hover { background:#e6f5fa; }
+.bbr-days li:hover { border-left-color:var(--blue); }
+.bbr-days strong { flex:0 0 26px; font-family:'Playfair Display', serif; font-size:19px; color:var(--blue-dark); }
+.bbr-days em { display:block; width:max-content; margin-bottom:3px; font-style:normal; font-size:9px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--navy); background:var(--orange); padding:2px 7px; border-radius:99px; }
+.bbr-days li.is-today { border-color:var(--orange); background:#fff7ea; }
+.bbr-graphic img { display:block; width:100%; height:auto; border-radius:10px; box-shadow:0 12px 25px rgba(20,37,52,.14); }
+.bbr-graphic .button { width:100%; margin-top:16px; }
+.bbr-story { align-items:center; }
+.bbr-quotes { display:grid; gap:26px; }
+.bbr-quotes blockquote { margin:0; padding-left:22px; border-left:3px solid var(--orange); font-family:'Playfair Display', serif; font-style:italic; font-size:clamp(20px, 2.2vw, 25px); line-height:1.5; color:#29404e; }
+.bbr-quotes p { padding-left:25px; color:var(--slate); font-size:13px; font-weight:700; }
+
+/* Homepage strip for the Big Bible Read, under the What's On banner */
+.bbr-strip { background:#e6f5fa; color:var(--navy); border-top:0; }
+.bbr-strip > .events-banner-inner > svg { color:var(--blue-dark); }
+.events-banner.bbr-strip p { color:#3f5566; }
+.events-banner.bbr-strip strong { color:var(--navy); }
+.bbr-strip .events-banner-link { background:var(--blue-dark); }
+
+@media (max-width: 1000px) {
+  .bbr-plan { grid-template-columns:1fr; }
+  .bbr-graphic { max-width:440px; }
+}
+@media (max-width: 800px) {
+  .bbr-hero { grid-template-columns:1fr; gap:36px; }
+}
+@media (max-width: 560px) {
+  .bbr-days { columns:1; }
+}

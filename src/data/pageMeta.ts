@@ -66,6 +66,11 @@ export const pageMeta: Record<string, { title: string; description: string; imag
     title: `What’s On | ${SITE}`,
     description: 'Upcoming events at Glenmachan Church of God in East Belfast: special nights, dinners and days out. Everyone welcome.',
   },
+  '/big-bible-read': {
+    title: `Big Bible Read 2027 | ${SITE}`,
+    description: 'Read the whole Bible in a year with Glenmachan Church of God, East Belfast. See today’s reading, download the monthly plan and read along at your own pace.',
+    image: '/images/share/big-bible-read-2027.jpg',
+  },
   '/photos': {
     title: `Photos | ${SITE}`,
     description: 'Photos from recent events at Glenmachan Church of God in East Belfast, from Carols by Candlelight to the Christmas chip afterwards.',

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, CalendarDays, Clock3, MapPin, Ticket, Users } from 'lucide-react';
+import { ArrowRight, BookOpen, CalendarDays, Clock3, MapPin, Ticket, Users } from 'lucide-react';
 import { livePromos } from '@/data/promo';
 import { church } from '@/data/church';
 
@@ -78,6 +78,12 @@ export default function Events() {
               <h3>Groups for every age</h3>
               <p>Children and youth, women, men, seniors and prayer: there are groups and meetings at Glenmachan all through the week.</p>
               <Link className="text-link" to="/church-life">See church life <ArrowRight size={17} /></Link>
+            </article>
+            <article className="info-card wide">
+              <div className="info-icon"><BookOpen size={22} /></div>
+              <h3>Big Bible Read 2027</h3>
+              <p>All through the year we’re reading the whole Bible together, a little every day. Join in any time, at your own pace.</p>
+              <Link className="text-link" to="/big-bible-read">See today’s reading <ArrowRight size={17} /></Link>
             </article>
           </div>
         </div>
