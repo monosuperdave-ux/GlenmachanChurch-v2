@@ -65,7 +65,7 @@ export default function BigBibleRead() {
         <div className="container">
           <div className="section-label">The reading plan</div>
           <h2 id="bbr-readings-title">{monthName}’s <span>readings.</span></h2>
-          <p className="bbr-note">Open your own Bible, tap a day to read it online, or tap Listen to hear it read by David Suchet. Both open on the Bible Gateway website.</p>
+          <p className="bbr-note">Open your own Bible, tap a day to read it online, or tap Listen to hear it read aloud by Simon Bubb. Both use the New King James Version (NKJV) and open on the Bible Gateway website.</p>
           <div className={graphic ? 'bbr-plan' : 'bbr-plan no-graphic'}>
             <ol className="bbr-days">
               {readings.map((r) => (

@@ -53,8 +53,10 @@ const months: Month[] = [
   },
 ];
 
-// The Bible version the "read online" links open (any Bible Gateway code, e.g. NIVUK, ESVUK, NKJV, CSB)
-const VERSION = 'NIVUK';
+// The Bible version the "read online" links open (a Bible Gateway code), and the
+// recording the Listen buttons play. If you change one, change the other to match.
+const VERSION = 'NKJV';
+const AUDIO = 'bubb/nkjv'; // read by Simon Bubb
 
 // Short names → full names. Anything not listed here is shown exactly as typed.
 const books: Record<string, string> = {
@@ -93,7 +95,7 @@ function audioRef(passage: string) {
   return `${start}-${verse ? `${book}.${chapter}.${end}` : `${book}.${end}`}`;
 }
 
-// listen: David Suchet reading the NIV, free on Bible Gateway. It plays the day's chapters one after another.
+// listen: Simon Bubb reading the NKJV, free on Bible Gateway. It plays the day's chapters one after another.
 export type Reading = { day: number; passages: string[]; link: string; listen?: string };
 
 function parse(text: string): Reading[] {
@@ -106,7 +108,7 @@ function parse(text: string): Reading[] {
       day: Number(day),
       passages: passages.map((p) => p.replace(/-/g, '–')),
       link: `https://www.biblegateway.com/passage/?search=${search}&version=${VERSION}`,
-      listen: audio.every(Boolean) ? `https://www.biblegateway.com/audio/suchet/nivuk/${audio.join(',')}` : undefined,
+      listen: audio.every(Boolean) ? `https://www.biblegateway.com/audio/${AUDIO}/${audio.join(',')}` : undefined,
     };
   });
 }
