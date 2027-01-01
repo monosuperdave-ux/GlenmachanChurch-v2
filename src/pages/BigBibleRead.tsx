@@ -5,7 +5,7 @@ import { bibleRead } from '@/data/bibleRead';
 // Big Bible Read 2027 (/big-bible-read): the whole church reading the Bible in a year.
 // The readings live in src/data/bibleRead.ts. Add each new month there.
 // Billy Wilson's words are quoted from the video he shared with Adelphos at New Year 2027;
-// please don't reword the parts in quotation marks.
+// please don’t reword the parts in quotation marks ("I pray to God" was changed at the church’s request).
 
 export default function BigBibleRead() {
   const { monthName, thisMonthName, upToDate, graphic, readings, today, dateLabel } = bibleRead();
@@ -55,7 +55,7 @@ export default function BigBibleRead() {
           </div>
           <div className="feature-quote">
             <div className="feature-quote-icon"><BookOpen size={24} /></div>
-            <p>“I pray God that you will dedicate to read the Bible every day, and read it with a soft and open heart, that you may receive the treasures of blessing that God has for you.”</p>
+            <p>“I pray to God that you will dedicate to read the Bible every day, and read it with a soft and open heart, that you may receive the treasures of blessing that God has for you.”</p>
             <span>Billy Wilson, founding member and elder</span>
           </div>
         </div>
